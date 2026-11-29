@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28 12:23",
+ "updated": "2026-11-29 11:09",
  "schoolYear": 2026,
  "source": "NEIS 교육정보 개방 포털 (학교기본정보, 급식식단정보)",
  "schools": [
@@ -14,7 +14,7 @@
    "homepage": "http://gadeuk.sjedues.kr",
    "tel": "044-999-7600",
    "avgServed": 644,
-   "mealDays": 166,
+   "mealDays": 188,
    "avgWastePerPersonG": 100.5
   },
   {
@@ -42,7 +42,7 @@
    "homepage": "http://gamsung.sjedues.kr",
    "tel": "044-866-7058",
    "avgServed": 97,
-   "mealDays": 165,
+   "mealDays": 187,
    "avgWastePerPersonG": 75.8
   },
   {
@@ -55,8 +55,8 @@
    "coedu": "남여공학",
    "homepage": "http://gowoon.sjedues.kr",
    "tel": "044-903-4300",
-   "avgServed": 1107,
-   "mealDays": 168,
+   "avgServed": 1106,
+   "mealDays": 190,
    "avgWastePerPersonG": 100.9
   },
   {
@@ -69,8 +69,8 @@
    "coedu": "남여공학",
    "homepage": "http://geulbeot.sjedues.kr",
    "tel": "044-999-5300",
-   "avgServed": 926,
-   "mealDays": 166,
+   "avgServed": 924,
+   "mealDays": 188,
    "avgWastePerPersonG": 84.3
   },
   {
@@ -83,8 +83,8 @@
    "coedu": "남여공학",
    "homepage": "http://kumnam.sjedues.kr/",
    "tel": "044-866-9715",
-   "avgServed": 232,
-   "mealDays": 168,
+   "avgServed": 233,
+   "mealDays": 190,
    "avgWastePerPersonG": 105.3
   },
   {
@@ -98,7 +98,7 @@
    "homepage": "http://narae.sjedues.kr",
    "tel": "044-867-8061",
    "avgServed": 968,
-   "mealDays": 172,
+   "mealDays": 190,
    "avgWastePerPersonG": 101.0
   },
   {
@@ -111,8 +111,8 @@
    "coedu": "남여공학",
    "homepage": "https://naru.sjedues.kr/",
    "tel": "044-960-9600",
-   "avgServed": 744,
-   "mealDays": 163,
+   "avgServed": 743,
+   "mealDays": 185,
    "avgWastePerPersonG": 94.5
   },
   {
@@ -139,8 +139,8 @@
    "coedu": "남여공학",
    "homepage": "http://neulbom.sjedues.kr",
    "tel": "044-903-3400",
-   "avgServed": 314,
-   "mealDays": 164,
+   "avgServed": 312,
+   "mealDays": 186,
    "avgWastePerPersonG": 100.7
   },
   {
@@ -154,7 +154,7 @@
    "homepage": "https://dabit.sjedues.kr",
    "tel": "044-903-3500",
    "avgServed": 419,
-   "mealDays": 163,
+   "mealDays": 185,
    "avgWastePerPersonG": 99.9
   },
   {
@@ -182,7 +182,7 @@
    "homepage": "http://daepyeong.sjedues.kr",
    "tel": "044-902-4100",
    "avgServed": 817,
-   "mealDays": 168,
+   "mealDays": 190,
    "avgWastePerPersonG": 77.7
   },
   {
@@ -209,8 +209,8 @@
    "coedu": "남여공학",
    "homepage": "http://duru.sjedues.kr/",
    "tel": "044-903-2700",
-   "avgServed": 1024,
-   "mealDays": 164,
+   "avgServed": 1021,
+   "mealDays": 186,
    "avgWastePerPersonG": 89.6
   },
   {
@@ -224,7 +224,7 @@
    "homepage": "http://mir.sjedues.kr",
    "tel": "044-960-2900",
    "avgServed": 480,
-   "mealDays": 164,
+   "mealDays": 186,
    "avgWastePerPersonG": 83.8
   },
   {
@@ -237,8 +237,8 @@
    "coedu": "남여공학",
    "homepage": "https://bareun.sjedues.kr/",
    "tel": "044-995-9500",
-   "avgServed": 905,
-   "mealDays": 165,
+   "avgServed": 903,
+   "mealDays": 187,
    "avgWastePerPersonG": 89.0
   },
   {
@@ -265,8 +265,8 @@
    "coedu": "남여공학",
    "homepage": "http://boram.sjedues.kr/",
    "tel": "044-903-0300",
-   "avgServed": 922,
-   "mealDays": 165,
+   "avgServed": 923,
+   "mealDays": 187,
    "avgWastePerPersonG": 78.5
   },
   {
@@ -280,7 +280,7 @@
    "homepage": "http://bugang.sjedues.kr",
    "tel": "044-902-1600",
    "avgServed": 170,
-   "mealDays": 164,
+   "mealDays": 186,
    "avgWastePerPersonG": 76.3
   },
   {
@@ -307,8 +307,8 @@
    "coedu": "남여공학",
    "homepage": "http://saetteum.sjedues.kr",
    "tel": "044-999-7400",
-   "avgServed": 789,
-   "mealDays": 165,
+   "avgServed": 790,
+   "mealDays": 187,
    "avgWastePerPersonG": 96.4
   },
   {
@@ -321,8 +321,8 @@
    "coedu": "남여공학",
    "homepage": "http://saerom.sjedues.kr",
    "tel": "044-999-5600",
-   "avgServed": 1414,
-   "mealDays": 163,
+   "avgServed": 1415,
+   "mealDays": 185,
    "avgWastePerPersonG": 106.1
   },
   {
@@ -349,8 +349,8 @@
    "coedu": "남여공학",
    "homepage": "http://ygdowon.sjedues.kr/",
    "tel": "044-960-8600",
-   "avgServed": 535,
-   "mealDays": 156,
+   "avgServed": 531,
+   "mealDays": 178,
    "avgWastePerPersonG": 79.9
   },
   {
@@ -364,7 +364,7 @@
    "homepage": "http://sodam.sjedues.kr/",
    "tel": "044-861-7300",
    "avgServed": 1184,
-   "mealDays": 166,
+   "mealDays": 188,
    "avgWastePerPersonG": 88.3
   },
   {
@@ -419,8 +419,8 @@
    "coedu": "남여공학",
    "homepage": "http://ssr.sjedues.kr",
    "tel": "044-863-0250",
-   "avgServed": 197,
-   "mealDays": 142,
+   "avgServed": 198,
+   "mealDays": 164,
    "avgWastePerPersonG": 82.6
   },
   {
@@ -462,7 +462,7 @@
    "homepage": "http://yeoul.sjedues.kr",
    "tel": "044-999-6100",
    "avgServed": 780,
-   "mealDays": 166,
+   "mealDays": 188,
    "avgWastePerPersonG": 93.1
   },
   {
@@ -490,7 +490,7 @@
    "homepage": "yd.sjedues.kr",
    "tel": "044-864-9300",
    "avgServed": 50,
-   "mealDays": 166,
+   "mealDays": 188,
    "avgWastePerPersonG": 79.4
   },
   {
@@ -518,7 +518,7 @@
    "homepage": "http://yeonseo.sjedues.kr",
    "tel": "044-867-7032",
    "avgServed": 197,
-   "mealDays": 169,
+   "mealDays": 191,
    "avgWastePerPersonG": 99.3
   },
   {
@@ -531,8 +531,8 @@
    "coedu": "남여공학",
    "homepage": "http://yeonse.sjedues.kr",
    "tel": "044-860-6500",
-   "avgServed": 420,
-   "mealDays": 167,
+   "avgServed": 419,
+   "mealDays": 189,
    "avgWastePerPersonG": 94.9
   },
   {
@@ -574,7 +574,7 @@
    "homepage": "http://eutteum.sjedues.kr",
    "tel": "044-903-2500",
    "avgServed": 493,
-   "mealDays": 168,
+   "mealDays": 190,
    "avgWastePerPersonG": 79.2
   },
   {
@@ -588,7 +588,7 @@
    "homepage": "http://uirang.sjedues.kr",
    "tel": "044-852-6872",
    "avgServed": 92,
-   "mealDays": 169,
+   "mealDays": 191,
    "avgWastePerPersonG": 79.2
   },
   {
@@ -601,8 +601,8 @@
    "coedu": "남여공학",
    "homepage": "http://janggi.sjedues.kr",
    "tel": "044-857-4066",
-   "avgServed": 94,
-   "mealDays": 165,
+   "avgServed": 93,
+   "mealDays": 187,
    "avgWastePerPersonG": 81.8
   },
   {
@@ -616,7 +616,7 @@
    "homepage": "http://jeondong.sjedues.kr",
    "tel": "044-863-1208",
    "avgServed": 66,
-   "mealDays": 161,
+   "mealDays": 183,
    "avgWastePerPersonG": 77.7
   },
   {
@@ -658,7 +658,7 @@
    "homepage": "http://jdd.sjedues.kr",
    "tel": "044-861-4600",
    "avgServed": 564,
-   "mealDays": 165,
+   "mealDays": 187,
    "avgWastePerPersonG": 94.5
   },
   {
@@ -672,7 +672,7 @@
    "homepage": "http://jmd.sjedues.kr",
    "tel": "044-865-2245",
    "avgServed": 83,
-   "mealDays": 166,
+   "mealDays": 188,
    "avgWastePerPersonG": 80.0
   },
   {
@@ -700,7 +700,7 @@
    "homepage": "http://jongchon.sjedues.kr",
    "tel": "044-903-3600",
    "avgServed": 760,
-   "mealDays": 165,
+   "mealDays": 187,
    "avgWastePerPersonG": 84.1
   },
   {
@@ -741,8 +741,8 @@
    "coedu": "남여공학",
    "homepage": "http://hangyeol.sjedues.kr",
    "tel": "044-902-3400",
-   "avgServed": 1048,
-   "mealDays": 166,
+   "avgServed": 1043,
+   "mealDays": 188,
    "avgWastePerPersonG": 104.1
   },
   {
@@ -756,7 +756,7 @@
    "homepage": "http://sjhansol.sjedues.kr",
    "tel": "044-410-4399",
    "avgServed": 508,
-   "mealDays": 168,
+   "mealDays": 190,
    "avgWastePerPersonG": 91.5
   },
   {
@@ -811,8 +811,8 @@
    "coedu": "남여공학",
    "homepage": "geumho.sjedums.kr",
    "tel": "044-850-0400",
-   "avgServed": 590,
-   "mealDays": 163,
+   "avgServed": 591,
+   "mealDays": 185,
    "avgWastePerPersonG": 122.2
   },
   {
@@ -839,8 +839,8 @@
    "coedu": "남여공학",
    "homepage": "http://dajeong.sjedums.kr/",
    "tel": "044-902-1800",
-   "avgServed": 1006,
-   "mealDays": 164,
+   "avgServed": 1007,
+   "mealDays": 176,
    "avgWastePerPersonG": 126.6
   },
   {
@@ -854,7 +854,7 @@
    "homepage": "http://dodam.sjedums.kr",
    "tel": "044-410-0205",
    "avgServed": 674,
-   "mealDays": 165,
+   "mealDays": 187,
    "avgWastePerPersonG": 112.4
   },
   {
@@ -868,7 +868,7 @@
    "homepage": "http://duru.sjedums.kr",
    "tel": "044-903-3100",
    "avgServed": 1066,
-   "mealDays": 164,
+   "mealDays": 186,
    "avgWastePerPersonG": 99.5
   },
   {
@@ -895,8 +895,8 @@
    "coedu": "남여공학",
    "homepage": "http://boram.sjedums.kr",
    "tel": "044-999-6400",
-   "avgServed": 942,
-   "mealDays": 164,
+   "avgServed": 944,
+   "mealDays": 186,
    "avgWastePerPersonG": 111.8
   },
   {
@@ -910,7 +910,7 @@
    "homepage": "http://bugang.sjedums.kr/",
    "tel": "044-275-4081",
    "avgServed": 136,
-   "mealDays": 163,
+   "mealDays": 184,
    "avgWastePerPersonG": 124.8
   },
   {
@@ -924,7 +924,7 @@
    "homepage": "https://sanul.sjedums.kr/",
    "tel": "0449609300",
    "avgServed": 552,
-   "mealDays": 168,
+   "mealDays": 190,
    "avgWastePerPersonG": 106.0
   },
   {
@@ -938,7 +938,7 @@
    "homepage": "http://saetteum.sjedums.kr/index.do?sso=ok",
    "tel": "044-999-5900",
    "avgServed": 707,
-   "mealDays": 162,
+   "mealDays": 166,
    "avgWastePerPersonG": 90.4
   },
   {
@@ -951,8 +951,8 @@
    "coedu": "남여공학",
    "homepage": "http://saerom.sjedums.kr",
    "tel": "044-998-2650",
-   "avgServed": 876,
-   "mealDays": 163,
+   "avgServed": 877,
+   "mealDays": 185,
    "avgWastePerPersonG": 98.5
   },
   {
@@ -966,7 +966,7 @@
    "homepage": "http://saeum.sjedums.kr",
    "tel": "044-999-6500",
    "avgServed": 825,
-   "mealDays": 165,
+   "mealDays": 187,
    "avgWastePerPersonG": 113.2
   },
   {
@@ -980,7 +980,7 @@
    "homepage": "http://sejong.sjedums.kr",
    "tel": "044-864-2071",
    "avgServed": 459,
-   "mealDays": 166,
+   "mealDays": 188,
    "avgWastePerPersonG": 93.4
   },
   {
@@ -1007,8 +1007,8 @@
    "coedu": "남여공학",
    "homepage": "http://areum.sjedums.kr",
    "tel": "044-902-1000",
-   "avgServed": 1015,
-   "mealDays": 163,
+   "avgServed": 1017,
+   "mealDays": 185,
    "avgWastePerPersonG": 128.8
   },
   {
@@ -1036,7 +1036,7 @@
    "homepage": "http://eojin.sjedums.kr",
    "tel": "0444100750",
    "avgServed": 431,
-   "mealDays": 162,
+   "mealDays": 184,
    "avgWastePerPersonG": 90.1
   },
   {
@@ -1050,7 +1050,7 @@
    "homepage": "http://yeondong.sjedums.kr",
    "tel": "044-864-7021",
    "avgServed": 50,
-   "mealDays": 166,
+   "mealDays": 188,
    "avgWastePerPersonG": 103.4
   },
   {
@@ -1064,7 +1064,7 @@
    "homepage": "http://yeonseo.sjedums.kr",
    "tel": "044-902-0900",
    "avgServed": 95,
-   "mealDays": 165,
+   "mealDays": 187,
    "avgWastePerPersonG": 110.8
   },
   {
@@ -1077,8 +1077,8 @@
    "coedu": "남여공학",
    "homepage": "http://janggi.sjedums.kr/",
    "tel": "044-998-3147",
-   "avgServed": 94,
-   "mealDays": 159,
+   "avgServed": 93,
+   "mealDays": 181,
    "avgWastePerPersonG": 96.4
   },
   {
@@ -1105,8 +1105,8 @@
    "coedu": "남여공학",
    "homepage": "http://jochiwon.sjedums.kr",
    "tel": "044-863-0772",
-   "avgServed": 842,
-   "mealDays": 163,
+   "avgServed": 843,
+   "mealDays": 185,
    "avgWastePerPersonG": 123.0
   },
   {
@@ -1119,8 +1119,8 @@
    "coedu": "남여공학",
    "homepage": "http://jongchon.sjedums.kr/",
    "tel": "044-903-3200",
-   "avgServed": 1154,
-   "mealDays": 165,
+   "avgServed": 1156,
+   "mealDays": 187,
    "avgWastePerPersonG": 108.6
   },
   {
@@ -1133,8 +1133,8 @@
    "coedu": "남여공학",
    "homepage": "https://jiphyeon.sjedums.kr",
    "tel": "044-902-9600",
-   "avgServed": 427,
-   "mealDays": 162,
+   "avgServed": 428,
+   "mealDays": 184,
    "avgWastePerPersonG": 122.1
   },
   {
@@ -1148,7 +1148,7 @@
    "homepage": "http://sjhansol.sjedums.kr",
    "tel": "044-868-1731",
    "avgServed": 838,
-   "mealDays": 169,
+   "mealDays": 183,
    "avgWastePerPersonG": 126.5
   },
   {
@@ -1161,8 +1161,8 @@
    "coedu": "남여공학",
    "homepage": "http://haemil.sjedums.kr",
    "tel": "044-902-7200",
-   "avgServed": 351,
-   "mealDays": 160,
+   "avgServed": 346,
+   "mealDays": 182,
    "avgWastePerPersonG": 106.9
   },
   {
@@ -1175,8 +1175,8 @@
    "coedu": "남여공학",
    "homepage": "https://gowoon.sjeduhs.kr/",
    "tel": "044-903-2310",
-   "avgServed": 863,
-   "mealDays": 167,
+   "avgServed": 862,
+   "mealDays": 187,
    "avgWastePerPersonG": 97.9
   },
   {
@@ -1189,8 +1189,8 @@
    "coedu": "남여공학",
    "homepage": "http://dajeong.sjeduhs.kr",
    "tel": "044-410-3400",
-   "avgServed": 1034,
-   "mealDays": 165,
+   "avgServed": 1036,
+   "mealDays": 187,
    "avgWastePerPersonG": 134.5
   },
   {
@@ -1217,8 +1217,8 @@
    "coedu": "남여공학",
    "homepage": "http://duru.sjeduhs.kr",
    "tel": "044-903-2200",
-   "avgServed": 864,
-   "mealDays": 165,
+   "avgServed": 862,
+   "mealDays": 187,
    "avgWastePerPersonG": 115.5
   },
   {
@@ -1231,8 +1231,8 @@
    "coedu": "남여공학",
    "homepage": "http://bangok.sjeduhs.kr/",
    "tel": "044-902-7700",
-   "avgServed": 671,
-   "mealDays": 166,
+   "avgServed": 665,
+   "mealDays": 187,
    "avgWastePerPersonG": 114.6
   },
   {
@@ -1260,7 +1260,7 @@
    "homepage": "http://saerom.sjeduhs.kr",
    "tel": "044-999-6300",
    "avgServed": 1060,
-   "mealDays": 164,
+   "mealDays": 186,
    "avgWastePerPersonG": 100.2
   },
   {
@@ -1357,8 +1357,8 @@
    "coedu": "남여공학",
    "homepage": "http://sjarts.sjeduhs.kr",
    "tel": "044-902-3000",
-   "avgServed": 266,
-   "mealDays": 148,
+   "avgServed": 265,
+   "mealDays": 169,
    "avgWastePerPersonG": 128.1
   },
   {
@@ -1371,8 +1371,8 @@
    "coedu": "남여공학",
    "homepage": "http://sejongjys.sjeduhs.kr",
    "tel": "044-902-2800",
-   "avgServed": 480,
-   "mealDays": 163,
+   "avgServed": 474,
+   "mealDays": 185,
    "avgWastePerPersonG": 136.8
   },
   {
@@ -1385,8 +1385,8 @@
    "coedu": "남여공학",
    "homepage": "https://sejongcampus.sjeduhs.kr/",
    "tel": "044-995-8000",
-   "avgServed": 811,
-   "mealDays": 164,
+   "avgServed": 809,
+   "mealDays": 183,
    "avgWastePerPersonG": 126.4
   },
   {
@@ -1413,8 +1413,8 @@
    "coedu": "남여공학",
    "homepage": "http://areum.sjeduhs.kr",
    "tel": "044-902-6400",
-   "avgServed": 1102,
-   "mealDays": 163,
+   "avgServed": 1100,
+   "mealDays": 185,
    "avgWastePerPersonG": 131.4
   },
   {
@@ -1427,8 +1427,8 @@
    "coedu": "남여공학",
    "homepage": "http://yangji.sjeduhs.kr",
    "tel": "044-903-2000",
-   "avgServed": 839,
-   "mealDays": 162,
+   "avgServed": 832,
+   "mealDays": 180,
    "avgWastePerPersonG": 111.1
   },
   {
@@ -1441,8 +1441,8 @@
    "coedu": "남여공학",
    "homepage": "http://jongchon.sjeduhs.kr",
    "tel": "044-903-2100",
-   "avgServed": 1115,
-   "mealDays": 161,
+   "avgServed": 1116,
+   "mealDays": 182,
    "avgWastePerPersonG": 111.8
   },
   {
@@ -1469,8 +1469,8 @@
    "coedu": "남여공학",
    "homepage": "http://haemil.sjeduhs.kr",
    "tel": "044-902-8500",
-   "avgServed": 350,
-   "mealDays": 166,
+   "avgServed": 346,
+   "mealDays": 188,
    "avgWastePerPersonG": 132.9
   }
  ]
