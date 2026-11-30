@@ -31,6 +31,7 @@ jobs:
         env:
           NEIS_API_KEY: ${{ secrets.NEIS_API_KEY }}
           KAKAO_REST_API_KEY: ${{ secrets.KAKAO_REST_API_KEY }}   # 선택: 있으면 학교 좌표를 미리 계산
+          SCHOOLINFO_KEY: ${{ secrets.SCHOOLINFO_KEY }}           # 학교알리미: 학생수·교직원수
         run: python3 scripts/fetch_neis.py
 
       - name: 바뀐 데이터 커밋

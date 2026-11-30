@@ -190,13 +190,85 @@ GEO_CACHE = DATA / "geo.json"
 STATS_FILE = DATA / "extra" / "stats.json"   # 실제 학생수·교직원수 (학교알리미 등) {학교코드: {"students": 0, "staff": 0}}
 
 
-def school_stats(code, year, level, classes, avg_served):
-    """학급수: NEIS 학급정보(실제). 학생수·교직원수: NEIS 미제공 → stats.json 이 있으면 사용, 없으면 가상 추정."""
+# ---------- 학교알리미(정보공시) OpenAPI : 학생수·교직원수 ----------
+SCHOOLINFO_URL = "https://www.schoolinfo.go.kr/openApi.do"
+SCHOOLINFO_STATUS = DATA / "extra" / "schoolinfo_status.json"   # 수집 결과 요약(키 미포함) — 점검용
+SI_KINDS = {"02": "초등학교", "03": "중학교", "04": "고등학교", "05": "특수학교", "07": "각종학교"}
+SI_SIDO, SI_SGG = "36", "36110"   # 세종특별자치시
+
+
+def _num(v):
+    try:
+        return int(float(str(v).replace(",", "").strip()))
+    except (TypeError, ValueError):
+        return None
+
+
+def _norm(name):
+    return re.sub(r"\s+", "", name or "")
+
+
+def si_request(key, api_type, kind, year):
+    q = {"apiKey": key, "apiType": api_type, "pbanYr": year, "schulKndCode": kind, "sidoCode": SI_SIDO, "sggCode": SI_SGG}
+    req = urllib.request.Request(SCHOOLINFO_URL + "?" + urllib.parse.urlencode(q), headers={"User-Agent": "sejong-meal-dashboard"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        body = json.loads(r.read().decode("utf-8"))
+    return body.get("resultCode"), body.get("resultMsg"), body.get("list") or []
+
+
+def schoolinfo_all(year):
+    """학교명 → {students, teachers, staffs, year}. 키가 없거나 실패하면 빈 dict.
+    09 학년별·학급별 학생수(COL_S_SUM), 22 직위별 교원 현황(COL_S), 68 직원 현황(SUM_1~3)"""
+    key = os.environ.get("SCHOOLINFO_KEY", "").strip()
+    if not key:
+        print("학교알리미: SCHOOLINFO_KEY 없음 → 학생수·교직원수 가상 추정")
+        return {}
+    out, status = {}, {"checked": datetime.date.today().isoformat(), "calls": []}
+    for api_type in ["09", "22", "68"]:
+        for kind in SI_KINDS:
+            rows, used, msg = [], None, ""
+            for y in [year, year - 1]:   # 올해 공시가 아직 없으면 전년도
+                try:
+                    code, msg, rows = si_request(key, api_type, kind, y)
+                except Exception as e:
+                    code, msg, rows = "error", str(e)[:120], []
+                if rows:
+                    used = y
+                    break
+                time.sleep(0.3)
+            status["calls"].append({"apiType": api_type, "kind": SI_KINDS[kind], "year": used, "rows": len(rows),
+                                    "result": msg if not rows else "ok", "fields": sorted(rows[0].keys())[:60] if rows else []})
+            for r in rows:
+                d = out.setdefault(_norm(r.get("SCHUL_NM")), {})
+                d.setdefault("year", used)
+                if api_type == "09":
+                    d["students"] = _num(r.get("COL_S_SUM")) or _num(r.get("COL_SUM_S4"))
+                    d["siClasses"] = _num(r.get("COL_C_SUM")) or _num(r.get("COL_SUM_C4"))
+                elif api_type == "22":
+                    d["teachers"] = _num(r.get("COL_S"))
+                elif api_type == "68":
+                    parts = [_num(r.get(k)) for k in ("SUM_1", "SUM_2", "SUM_3")]
+                    d["staffs"] = sum(p for p in parts if p) if any(parts) else None
+            time.sleep(0.3)
+    status["schools"] = len(out)
+    SCHOOLINFO_STATUS.parent.mkdir(parents=True, exist_ok=True)
+    SCHOOLINFO_STATUS.write_text(json.dumps(status, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"학교알리미: {len(out)}개 학교 자료")
+    return out
+
+
+def school_stats(code, name, year, level, classes, avg_served, si):
+    """학급수: NEIS 학급정보. 학생수·교직원수: stats.json(수동) > 학교알리미 > 가상 추정."""
     real = {}
     if STATS_FILE.exists():
         real = json.loads(STATS_FILE.read_text(encoding="utf-8")).get(code, {})
     if real.get("students") is not None:
         return {"classes": classes, "students": real["students"], "staff": real.get("staff"), "statsSource": "school"}
+    d = si.get(_norm(name))
+    if d and d.get("students"):
+        staff = (d.get("teachers") or 0) + (d.get("staffs") or 0)
+        return {"classes": classes or d.get("siClasses"), "students": d["students"], "staff": staff or None,
+                "teachers": d.get("teachers"), "staffs": d.get("staffs"), "statsSource": "schoolinfo", "statsYear": d.get("year")}
     rnd = random.Random(int(hashlib.md5(("stats" + code).encode()).hexdigest()[:8], 16))
     per_class = {"초": 22, "중": 25, "고": 24, "특": 5, "각": 15}[level]
     students = round((classes or 0) * per_class * rnd.uniform(0.9, 1.08)) or (round(avg_served * 0.92) if avg_served else None)
@@ -240,6 +312,7 @@ def main():
     cfg = json.loads(CONFIG.read_text(encoding="utf-8"))
     year = cfg["schoolYear"]
     info = {r["SD_SCHUL_CODE"]: r for r in api("schoolInfo") if r["SCHUL_KND_SC_NM"] in LEVELS}
+    si = schoolinfo_all(year)
     print(f"세종 초·중·고·특수·각종 {len(info)}곳 조회")
     if cfg.get("target", "all") == "all":
         codes = [c for c, _ in sorted(info.items(), key=lambda x: (LEVEL_ORDER.index(LEVELS[x[1]["SCHUL_KND_SC_NM"]]), x[1]["SCHUL_NM"].strip()))]
@@ -277,7 +350,7 @@ def main():
         avg_waste = sum(w["perPersonG"] for w in waste) / len(waste) if waste else None
         kcals = [m["kcal"] for m in meals.values() if m.get("kcal")]
         classes = len(api("classInfo", SD_SCHUL_CODE=c, AY=str(year))) or None
-        school.update(school_stats(c, year, level, classes, school["avgServed"]))
+        school.update(school_stats(c, school["name"], year, level, classes, school["avgServed"], si))
         index.append(dict(school, mealDays=len(meals), avgKcal=round(sum(kcals) / len(kcals)) if kcals else None,
                           avgWastePerPersonG=round(avg_waste, 1) if avg_waste else None))
         print(f"  {school['name']}: 급식 {len(meals)}일")
@@ -295,6 +368,12 @@ def main():
         "updated": kst.strftime("%Y-%m-%d %H:%M"), "schoolYear": year,
         "source": "NEIS 교육정보 개방 포털 (학교기본정보, 급식식단정보)",
         "schools": index}, ensure_ascii=False, indent=1), encoding="utf-8")
+    if SCHOOLINFO_STATUS.exists() and si:
+        st = json.loads(SCHOOLINFO_STATUS.read_text(encoding="utf-8"))
+        st["matched"] = sum(1 for x in index if x.get("statsSource") == "schoolinfo")
+        st["unmatched"] = [x["name"] for x in index if x.get("statsSource") != "schoolinfo"]
+        SCHOOLINFO_STATUS.write_text(json.dumps(st, ensure_ascii=False, indent=1), encoding="utf-8")
+        print(f"학교알리미 연결: {st['matched']}/{len(index)}곳")
     print(f"완료: {len(index)}곳")
 
 

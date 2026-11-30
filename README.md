@@ -47,7 +47,11 @@
 
 ### 학급수·학생수·교직원수 (지도 정보 카드)
 - 학급수: NEIS `classInfo`(학급정보) 실제 값
-- 학생수·교직원수: NEIS 미제공 → 현재 **가상 추정값**. `data/extra/stats.json`에 `{"학교코드": {"students": 0, "staff": 0}}` 형식으로 실제 값(학교알리미 공시 등)을 넣으면 그 값을 사용합니다.
+- 학생수·교직원수: **학교알리미 OpenAPI** (GitHub Secret `SCHOOLINFO_KEY`)
+  - 09 학년별·학급별 학생수(`COL_S_SUM`), 22 직위별 교원 현황(`COL_S`), 68 직원 현황(`SUM_1~3`), 세종 `sidoCode=36`·`sggCode=36110`
+  - 올해 공시가 없으면 전년도 자료 사용, 학교명으로 NEIS 학교와 연결
+  - 수집 결과 요약(키 미포함): `data/extra/schoolinfo_status.json`
+  - 우선순위: `data/extra/stats.json`(수동 입력) > 학교알리미 > 가상 추정
 
 ## 로고
 원본은 `img/logo.png`이고, 화면에는 배경을 투명하게 만든 `img/logo-light.png`(라이트 모드)와 글자를 밝게 바꾼 `img/logo-dark.png`(다크 모드)가 테마에 맞춰 표시됩니다.

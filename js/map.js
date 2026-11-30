@@ -69,8 +69,9 @@
   const byId = (id) => state.schools.find((s) => s.id === id);
 
   /* ---------- 정보 카드 ---------- */
-  const srcTag = (src) => src === "NEIS" ? `<span class="st neis">NEIS</span>`
-    : src === "school" ? `<span class="st neis">학교알리미</span>` : `<span class="st virtual">가상</span>`;
+  const srcTag = (src, yr) => src === "NEIS" ? `<span class="st neis">NEIS</span>`
+    : src === "schoolinfo" ? `<span class="st neis" title="학교알리미 정보공시">학교알리미${yr ? ` ${yr}` : ""}</span>`
+    : src === "school" ? `<span class="st neis">학교 자료</span>` : `<span class="st virtual">가상</span>`;
   const shortName = (n) => n.replace(/초등학교$/, "초").replace(/중학교$/, "중").replace(/고등학교$/, "고");
 
   function cardHtml(s) {
@@ -78,8 +79,8 @@
       ["주소", esc(s.address)],
       ["전화번호", s.tel ? esc(s.tel) : "-"],
       ["학급수", s.classes ? `${fmt(s.classes)}학급 ${srcTag("NEIS")}` : "자료 없음"],
-      ["학생수", s.students ? `${fmt(s.students)}명 ${srcTag(s.statsSource)}` : "자료 없음"],
-      ["교직원수", s.staff ? `${fmt(s.staff)}명 ${srcTag(s.statsSource)}` : "자료 없음"],
+      ["학생수", s.students ? `${fmt(s.students)}명 ${srcTag(s.statsSource, s.statsYear)}` : "자료 없음"],
+      ["교직원수", s.staff ? `${fmt(s.staff)}명${s.teachers != null ? ` <span class="sub">(교원 ${fmt(s.teachers)}·직원 ${fmt(s.staffs || 0)})</span>` : ""} ${srcTag(s.statsSource, s.statsYear)}` : "자료 없음"],
       ["급식인원", s.avgServed ? `하루 평균 ${fmt(s.avgServed)}명 ${srcTag("NEIS")}` : "자료 없음"],
       ["급식일수", s.mealDays ? `${fmt(s.mealDays)}일 (학년도)` : "급식 자료 없음"],
       ["구분", [s.found, s.coedu].filter(Boolean).map(esc).join(" · ") || "-"],

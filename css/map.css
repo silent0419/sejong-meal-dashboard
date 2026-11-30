@@ -89,3 +89,4 @@
 .info-card .st { display: inline-block; margin-left: 4px; font-size: .64rem; font-weight: 700; padding: 0 6px; border-radius: 4px; vertical-align: 1px; }
 .info-card .st.neis { background: #2a78d6; color: #fff; }
 .info-card .st.virtual { background: #fab219; color: #0b0b0b; }
+.info-card dd .sub { font-weight: 400; font-size: .76rem; color: #52514e; }
