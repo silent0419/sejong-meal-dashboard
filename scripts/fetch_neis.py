@@ -186,6 +186,41 @@ def virtual_extra(code, level, meals):
                    "note": "가상 설문 (실제 식단에 나온 메뉴 중 선택, 복수응답)", "top": prefs}
 
 
+GEO_CACHE = DATA / "geo.json"
+
+
+def geocode_all(schools):
+    """카카오 로컬 API(REST 키)로 학교 주소 → 좌표. 키가 없으면 건너뜀(지도 페이지가 브라우저에서 변환).
+    결과는 data/geo.json 에 캐시해 주소가 바뀐 학교만 다시 조회한다."""
+    cache = json.loads(GEO_CACHE.read_text(encoding="utf-8")) if GEO_CACHE.exists() else {}
+    key = os.environ.get("KAKAO_REST_API_KEY", "").strip()
+    changed = False
+    for sc in schools:
+        hit = cache.get(sc["id"])
+        if hit and hit.get("address") == sc["address"]:
+            sc["lat"], sc["lng"] = hit["lat"], hit["lng"]
+            continue
+        if not key or not sc["address"]:
+            continue
+        url = "https://dapi.kakao.com/v2/local/search/address.json?" + urllib.parse.urlencode({"query": sc["address"]})
+        try:
+            req = urllib.request.Request(url, headers={"Authorization": f"KakaoAK {key}"})
+            with urllib.request.urlopen(req, timeout=15) as r:
+                docs = json.loads(r.read().decode("utf-8")).get("documents", [])
+        except Exception as e:
+            print(f"  좌표 변환 실패 {sc['name']}: {e}")
+            continue
+        if docs:
+            sc["lat"], sc["lng"] = round(float(docs[0]["y"]), 6), round(float(docs[0]["x"]), 6)
+            cache[sc["id"]] = {"address": sc["address"], "lat": sc["lat"], "lng": sc["lng"]}
+            changed = True
+        time.sleep(0.1)
+    if changed:
+        GEO_CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=1), encoding="utf-8")
+    n = sum(1 for sc in schools if "lat" in sc)
+    print(f"좌표 {n}/{len(schools)}곳" + ("" if key else " (KAKAO_REST_API_KEY 없음: 지도 페이지에서 변환)"))
+
+
 def main():
     cfg = json.loads(CONFIG.read_text(encoding="utf-8"))
     year = cfg["schoolYear"]
@@ -225,7 +260,9 @@ def main():
         data = dict(school, standard=STANDARDS[std_key], standardLevel=std_key, origins=origins, meals=meals, waste=waste, preference=pref, extraSource=src)
         (DATA / "meals" / f"{c}.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         avg_waste = sum(w["perPersonG"] for w in waste) / len(waste) if waste else None
-        index.append(dict(school, mealDays=len(meals), avgWastePerPersonG=round(avg_waste, 1) if avg_waste else None))
+        kcals = [m["kcal"] for m in meals.values() if m.get("kcal")]
+        index.append(dict(school, mealDays=len(meals), avgKcal=round(sum(kcals) / len(kcals)) if kcals else None,
+                          avgWastePerPersonG=round(avg_waste, 1) if avg_waste else None))
         print(f"  {school['name']}: 급식 {len(meals)}일")
         time.sleep(0.2)
 
@@ -235,6 +272,7 @@ def main():
         if f.name not in keep:
             f.unlink()
 
+    geocode_all(index)
     kst = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9)))
     (DATA / "schools.json").write_text(json.dumps({
         "updated": kst.strftime("%Y-%m-%d %H:%M"), "schoolYear": year,

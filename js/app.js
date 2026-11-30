@@ -81,7 +81,7 @@
     $("#calPrev").addEventListener("click", () => moveCal(-1));
     $("#calNext").addEventListener("click", () => moveCal(1));
     $("#calToday").addEventListener("click", goToday);
-    $("#mapBtn").addEventListener("click", () => toast("지도에서 찾기 기능은 준비 중입니다."));
+    $("#mapBtn").addEventListener("click", () => { location.href = "map.html" + (state.level ? `?level=${encodeURIComponent(state.level)}` : ""); });
     let wasNarrow = window.innerWidth < 600;
     window.addEventListener("resize", () => {
       const n = window.innerWidth < 600;

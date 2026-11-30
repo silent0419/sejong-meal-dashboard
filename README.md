@@ -35,6 +35,16 @@
 - `target`: `"all"` = 세종시 초·중·고·특수·각종학교 전체(신설·폐교 자동 반영), `"list"` = `schools`에 적은 학교코드(NEIS `SD_SCHUL_CODE`)만
 - `schoolYear`: 학년도(3월 1일 ~ 다음 해 2월 말일).
 
+## 지도에서 찾기 (카카오맵)
+`map.html` — 학교를 지도에 표시하고, 마우스를 올리면 기본 정보, **정보 보기**를 누르면 대시보드(`index.html?school=학교코드`)로 이동합니다.
+
+설정
+1. [카카오 디벨로퍼스](https://developers.kakao.com) → 내 애플리케이션 → 애플리케이션 추가
+2. **앱 설정 → 플랫폼 → Web**에 사이트 도메인 등록: `https://silent0419.github.io` (로컬 시험용 `http://localhost:8000`도 가능)
+3. **카카오맵** 사용 설정을 켬 (앱 설정 화면의 제품 설정)
+4. **앱 키 → JavaScript 키**를 `js/config.js`의 `kakaoJsKey`에 입력 (도메인 제한이 걸리는 공개용 키)
+5. (선택) **REST API 키**를 GitHub Secret `KAKAO_REST_API_KEY`로 등록하면 매일 수집 때 학교 좌표를 미리 계산해 `data/geo.json`에 저장합니다. 없으면 지도 페이지가 브라우저에서 주소→좌표 변환 후 캐시합니다.
+
 ## 로고
 원본은 `img/logo.png`이고, 화면에는 배경을 투명하게 만든 `img/logo-light.png`(라이트 모드)와 글자를 밝게 바꾼 `img/logo-dark.png`(다크 모드)가 테마에 맞춰 표시됩니다.
 

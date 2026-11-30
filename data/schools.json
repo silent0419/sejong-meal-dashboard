@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 10:56",
+ "updated": "2026-11-30 11:21",
  "schoolYear": 2026,
  "source": "NEIS 교육정보 개방 포털 (학교기본정보, 급식식단정보)",
  "schools": [
@@ -16,6 +16,7 @@
    "tel": "044-999-7600",
    "avgServed": 644,
    "mealDays": 188,
+   "avgKcal": 609,
    "avgWastePerPersonG": 100.5
   },
   {
@@ -31,6 +32,7 @@
    "tel": "044-903-1200",
    "avgServed": 610,
    "mealDays": 188,
+   "avgKcal": 655,
    "avgWastePerPersonG": 80.1
   },
   {
@@ -46,6 +48,7 @@
    "tel": "044-866-7058",
    "avgServed": 97,
    "mealDays": 187,
+   "avgKcal": 727,
    "avgWastePerPersonG": 75.8
   },
   {
@@ -61,6 +64,7 @@
    "tel": "044-903-4300",
    "avgServed": 1106,
    "mealDays": 190,
+   "avgKcal": 639,
    "avgWastePerPersonG": 100.9
   },
   {
@@ -76,6 +80,7 @@
    "tel": "044-999-5300",
    "avgServed": 924,
    "mealDays": 188,
+   "avgKcal": 626,
    "avgWastePerPersonG": 84.3
   },
   {
@@ -91,6 +96,7 @@
    "tel": "044-866-9715",
    "avgServed": 233,
    "mealDays": 190,
+   "avgKcal": 644,
    "avgWastePerPersonG": 105.3
   },
   {
@@ -106,6 +112,7 @@
    "tel": "044-867-8061",
    "avgServed": 968,
    "mealDays": 190,
+   "avgKcal": 648,
    "avgWastePerPersonG": 101.0
   },
   {
@@ -121,6 +128,7 @@
    "tel": "044-960-9600",
    "avgServed": 743,
    "mealDays": 185,
+   "avgKcal": 638,
    "avgWastePerPersonG": 94.5
   },
   {
@@ -136,6 +144,7 @@
    "tel": "044-902-8600",
    "avgServed": 1351,
    "mealDays": 188,
+   "avgKcal": 651,
    "avgWastePerPersonG": 84.7
   },
   {
@@ -151,6 +160,7 @@
    "tel": "044-903-3400",
    "avgServed": 312,
    "mealDays": 186,
+   "avgKcal": 645,
    "avgWastePerPersonG": 100.7
   },
   {
@@ -166,6 +176,7 @@
    "tel": "044-903-3500",
    "avgServed": 419,
    "mealDays": 185,
+   "avgKcal": 593,
    "avgWastePerPersonG": 99.9
   },
   {
@@ -181,6 +192,7 @@
    "tel": "044-902-3800",
    "avgServed": 1280,
    "mealDays": 188,
+   "avgKcal": 643,
    "avgWastePerPersonG": 88.8
   },
   {
@@ -196,6 +208,7 @@
    "tel": "044-902-4100",
    "avgServed": 817,
    "mealDays": 190,
+   "avgKcal": 649,
    "avgWastePerPersonG": 77.7
   },
   {
@@ -211,6 +224,7 @@
    "tel": "044-410-0103",
    "avgServed": 1034,
    "mealDays": 188,
+   "avgKcal": 673,
    "avgWastePerPersonG": 84.6
   },
   {
@@ -226,6 +240,7 @@
    "tel": "044-903-2700",
    "avgServed": 1021,
    "mealDays": 186,
+   "avgKcal": 655,
    "avgWastePerPersonG": 89.6
   },
   {
@@ -241,6 +256,7 @@
    "tel": "044-960-2900",
    "avgServed": 480,
    "mealDays": 186,
+   "avgKcal": 618,
    "avgWastePerPersonG": 83.8
   },
   {
@@ -256,6 +272,7 @@
    "tel": "044-995-9500",
    "avgServed": 903,
    "mealDays": 187,
+   "avgKcal": 622,
    "avgWastePerPersonG": 89.0
   },
   {
@@ -271,6 +288,7 @@
    "tel": "044-410-6000",
    "avgServed": 1034,
    "mealDays": 190,
+   "avgKcal": 618,
    "avgWastePerPersonG": 92.4
   },
   {
@@ -286,6 +304,7 @@
    "tel": "044-903-0300",
    "avgServed": 923,
    "mealDays": 187,
+   "avgKcal": 624,
    "avgWastePerPersonG": 78.5
   },
   {
@@ -301,6 +320,7 @@
    "tel": "044-902-1600",
    "avgServed": 170,
    "mealDays": 186,
+   "avgKcal": 664,
    "avgWastePerPersonG": 76.3
   },
   {
@@ -316,6 +336,7 @@
    "tel": "044-960-8300",
    "avgServed": 559,
    "mealDays": 190,
+   "avgKcal": 576,
    "avgWastePerPersonG": 101.2
   },
   {
@@ -331,6 +352,7 @@
    "tel": "044-999-7400",
    "avgServed": 790,
    "mealDays": 187,
+   "avgKcal": 770,
    "avgWastePerPersonG": 96.4
   },
   {
@@ -346,6 +368,7 @@
    "tel": "044-999-5600",
    "avgServed": 1415,
    "mealDays": 185,
+   "avgKcal": 574,
    "avgWastePerPersonG": 106.1
   },
   {
@@ -361,6 +384,7 @@
    "tel": "044-902-3200",
    "avgServed": 576,
    "mealDays": 190,
+   "avgKcal": 636,
    "avgWastePerPersonG": 85.0
   },
   {
@@ -376,6 +400,7 @@
    "tel": "044-960-8600",
    "avgServed": 531,
    "mealDays": 178,
+   "avgKcal": 453,
    "avgWastePerPersonG": 79.9
   },
   {
@@ -391,6 +416,7 @@
    "tel": "044-861-7300",
    "avgServed": 1184,
    "mealDays": 188,
+   "avgKcal": 617,
    "avgWastePerPersonG": 88.3
   },
   {
@@ -406,6 +432,7 @@
    "tel": "044-566-6060",
    "avgServed": 60,
    "mealDays": 187,
+   "avgKcal": 803,
    "avgWastePerPersonG": 88.5
   },
   {
@@ -421,6 +448,7 @@
    "tel": "044-410-2500",
    "avgServed": 463,
    "mealDays": 186,
+   "avgKcal": 611,
    "avgWastePerPersonG": 102.5
   },
   {
@@ -436,6 +464,7 @@
    "tel": "044-863-4101",
    "avgServed": 97,
    "mealDays": 190,
+   "avgKcal": 654,
    "avgWastePerPersonG": 104.3
   },
   {
@@ -451,6 +480,7 @@
    "tel": "044-863-0250",
    "avgServed": 198,
    "mealDays": 164,
+   "avgKcal": 660,
    "avgWastePerPersonG": 82.6
   },
   {
@@ -466,6 +496,7 @@
    "tel": "044-998-1845",
    "avgServed": 939,
    "mealDays": 188,
+   "avgKcal": 627,
    "avgWastePerPersonG": 91.2
   },
   {
@@ -481,6 +512,7 @@
    "tel": "044-867-9053",
    "avgServed": 499,
    "mealDays": 190,
+   "avgKcal": 666,
    "avgWastePerPersonG": 105.0
   },
   {
@@ -496,6 +528,7 @@
    "tel": "044-999-6100",
    "avgServed": 780,
    "mealDays": 188,
+   "avgKcal": 636,
    "avgWastePerPersonG": 93.1
   },
   {
@@ -511,6 +544,7 @@
    "tel": "044-863-4500",
    "avgServed": 97,
    "mealDays": 190,
+   "avgKcal": 654,
    "avgWastePerPersonG": 106.1
   },
   {
@@ -526,6 +560,7 @@
    "tel": "044-864-9300",
    "avgServed": 50,
    "mealDays": 188,
+   "avgKcal": 808,
    "avgWastePerPersonG": 79.4
   },
   {
@@ -541,6 +576,7 @@
    "tel": "044-867-7024",
    "avgServed": 107,
    "mealDays": 187,
+   "avgKcal": 672,
    "avgWastePerPersonG": 103.8
   },
   {
@@ -556,6 +592,7 @@
    "tel": "044-867-7032",
    "avgServed": 197,
    "mealDays": 191,
+   "avgKcal": 661,
    "avgWastePerPersonG": 99.3
   },
   {
@@ -571,6 +608,7 @@
    "tel": "044-860-6500",
    "avgServed": 419,
    "mealDays": 189,
+   "avgKcal": 614,
    "avgWastePerPersonG": 94.9
   },
   {
@@ -586,6 +624,7 @@
    "tel": "044-998-4202",
    "avgServed": 1265,
    "mealDays": 192,
+   "avgKcal": 594,
    "avgWastePerPersonG": 102.3
   },
   {
@@ -601,6 +640,7 @@
    "tel": "044-903-3700",
    "avgServed": 670,
    "mealDays": 188,
+   "avgKcal": 646,
    "avgWastePerPersonG": 75.4
   },
   {
@@ -616,6 +656,7 @@
    "tel": "044-903-2500",
    "avgServed": 493,
    "mealDays": 190,
+   "avgKcal": 612,
    "avgWastePerPersonG": 79.2
   },
   {
@@ -631,6 +672,7 @@
    "tel": "044-852-6872",
    "avgServed": 92,
    "mealDays": 191,
+   "avgKcal": 695,
    "avgWastePerPersonG": 79.2
   },
   {
@@ -646,6 +688,7 @@
    "tel": "044-857-4066",
    "avgServed": 93,
    "mealDays": 187,
+   "avgKcal": 711,
    "avgWastePerPersonG": 81.8
   },
   {
@@ -661,6 +704,7 @@
    "tel": "044-863-1208",
    "avgServed": 66,
    "mealDays": 183,
+   "avgKcal": 750,
    "avgWastePerPersonG": 77.7
   },
   {
@@ -676,6 +720,7 @@
    "tel": "044-863-1451",
    "avgServed": 135,
    "mealDays": 186,
+   "avgKcal": 703,
    "avgWastePerPersonG": 94.5
   },
   {
@@ -691,6 +736,7 @@
    "tel": "044-902-4800",
    "avgServed": 242,
    "mealDays": 187,
+   "avgKcal": 677,
    "avgWastePerPersonG": 84.9
   },
   {
@@ -706,6 +752,7 @@
    "tel": "044-861-4600",
    "avgServed": 564,
    "mealDays": 187,
+   "avgKcal": 671,
    "avgWastePerPersonG": 94.5
   },
   {
@@ -721,6 +768,7 @@
    "tel": "044-865-2245",
    "avgServed": 83,
    "mealDays": 188,
+   "avgKcal": 683,
    "avgWastePerPersonG": 80.0
   },
   {
@@ -736,6 +784,7 @@
    "tel": "044-902-1400",
    "avgServed": 357,
    "mealDays": 190,
+   "avgKcal": 672,
    "avgWastePerPersonG": 80.2
   },
   {
@@ -751,6 +800,7 @@
    "tel": "044-903-3600",
    "avgServed": 760,
    "mealDays": 187,
+   "avgKcal": 654,
    "avgWastePerPersonG": 84.1
   },
   {
@@ -766,6 +816,7 @@
    "tel": "044-902-6700",
    "avgServed": 851,
    "mealDays": 186,
+   "avgKcal": 605,
    "avgWastePerPersonG": 91.0
   },
   {
@@ -781,6 +832,7 @@
    "tel": "044-868-3782",
    "avgServed": 444,
    "mealDays": 186,
+   "avgKcal": 671,
    "avgWastePerPersonG": 78.2
   },
   {
@@ -796,6 +848,7 @@
    "tel": "044-902-3400",
    "avgServed": 1043,
    "mealDays": 188,
+   "avgKcal": 648,
    "avgWastePerPersonG": 104.1
   },
   {
@@ -811,6 +864,7 @@
    "tel": "044-410-4399",
    "avgServed": 508,
    "mealDays": 190,
+   "avgKcal": 665,
    "avgWastePerPersonG": 91.5
   },
   {
@@ -826,6 +880,7 @@
    "tel": "044-902-9900",
    "avgServed": 1311,
    "mealDays": 187,
+   "avgKcal": 591,
    "avgWastePerPersonG": 107.6
   },
   {
@@ -841,6 +896,7 @@
    "tel": "044-903-3300",
    "avgServed": 889,
    "mealDays": 186,
+   "avgKcal": 899,
    "avgWastePerPersonG": 116.6
   },
   {
@@ -856,6 +912,7 @@
    "tel": "0449996900",
    "avgServed": 431,
    "mealDays": 186,
+   "avgKcal": 810,
    "avgWastePerPersonG": 107.0
   },
   {
@@ -871,6 +928,7 @@
    "tel": "044-850-0400",
    "avgServed": 591,
    "mealDays": 185,
+   "avgKcal": 825,
    "avgWastePerPersonG": 122.2
   },
   {
@@ -886,6 +944,7 @@
    "tel": "044-902-0800",
    "avgServed": 639,
    "mealDays": 184,
+   "avgKcal": 829,
    "avgWastePerPersonG": 117.8
   },
   {
@@ -901,6 +960,7 @@
    "tel": "044-902-1800",
    "avgServed": 1007,
    "mealDays": 176,
+   "avgKcal": 851,
    "avgWastePerPersonG": 126.6
   },
   {
@@ -916,6 +976,7 @@
    "tel": "044-410-0205",
    "avgServed": 674,
    "mealDays": 187,
+   "avgKcal": 809,
    "avgWastePerPersonG": 112.4
   },
   {
@@ -931,6 +992,7 @@
    "tel": "044-903-3100",
    "avgServed": 1066,
    "mealDays": 186,
+   "avgKcal": 788,
    "avgWastePerPersonG": 99.5
   },
   {
@@ -946,6 +1008,7 @@
    "tel": "044-410-3600",
    "avgServed": 567,
    "mealDays": 186,
+   "avgKcal": 879,
    "avgWastePerPersonG": 120.9
   },
   {
@@ -961,6 +1024,7 @@
    "tel": "044-999-6400",
    "avgServed": 944,
    "mealDays": 186,
+   "avgKcal": 898,
    "avgWastePerPersonG": 111.8
   },
   {
@@ -976,6 +1040,7 @@
    "tel": "044-275-4081",
    "avgServed": 136,
    "mealDays": 184,
+   "avgKcal": 917,
    "avgWastePerPersonG": 124.8
   },
   {
@@ -991,6 +1056,7 @@
    "tel": "0449609300",
    "avgServed": 552,
    "mealDays": 190,
+   "avgKcal": 852,
    "avgWastePerPersonG": 106.0
   },
   {
@@ -1006,6 +1072,7 @@
    "tel": "044-999-5900",
    "avgServed": 707,
    "mealDays": 166,
+   "avgKcal": 815,
    "avgWastePerPersonG": 90.4
   },
   {
@@ -1021,6 +1088,7 @@
    "tel": "044-998-2650",
    "avgServed": 877,
    "mealDays": 185,
+   "avgKcal": 781,
    "avgWastePerPersonG": 98.5
   },
   {
@@ -1036,6 +1104,7 @@
    "tel": "044-999-6500",
    "avgServed": 825,
    "mealDays": 187,
+   "avgKcal": 851,
    "avgWastePerPersonG": 113.2
   },
   {
@@ -1051,6 +1120,7 @@
    "tel": "044-864-2071",
    "avgServed": 459,
    "mealDays": 188,
+   "avgKcal": 809,
    "avgWastePerPersonG": 93.4
   },
   {
@@ -1066,6 +1136,7 @@
    "tel": "044-905-0200",
    "avgServed": 680,
    "mealDays": 186,
+   "avgKcal": 953,
    "avgWastePerPersonG": 104.5
   },
   {
@@ -1081,6 +1152,7 @@
    "tel": "044-902-1000",
    "avgServed": 1017,
    "mealDays": 185,
+   "avgKcal": 823,
    "avgWastePerPersonG": 128.8
   },
   {
@@ -1096,6 +1168,7 @@
    "tel": "044-903-3000",
    "avgServed": 806,
    "mealDays": 186,
+   "avgKcal": 895,
    "avgWastePerPersonG": 118.8
   },
   {
@@ -1111,6 +1184,7 @@
    "tel": "0444100750",
    "avgServed": 431,
    "mealDays": 184,
+   "avgKcal": 804,
    "avgWastePerPersonG": 90.1
   },
   {
@@ -1126,6 +1200,7 @@
    "tel": "044-864-7021",
    "avgServed": 50,
    "mealDays": 188,
+   "avgKcal": 808,
    "avgWastePerPersonG": 103.4
   },
   {
@@ -1141,6 +1216,7 @@
    "tel": "044-902-0900",
    "avgServed": 95,
    "mealDays": 187,
+   "avgKcal": 960,
    "avgWastePerPersonG": 110.8
   },
   {
@@ -1156,6 +1232,7 @@
    "tel": "044-998-3147",
    "avgServed": 93,
    "mealDays": 181,
+   "avgKcal": 709,
    "avgWastePerPersonG": 96.4
   },
   {
@@ -1171,6 +1248,7 @@
    "tel": "044-863-3201",
    "avgServed": 102,
    "mealDays": 187,
+   "avgKcal": 797,
    "avgWastePerPersonG": 120.8
   },
   {
@@ -1186,6 +1264,7 @@
    "tel": "044-863-0772",
    "avgServed": 843,
    "mealDays": 185,
+   "avgKcal": 836,
    "avgWastePerPersonG": 123.0
   },
   {
@@ -1201,6 +1280,7 @@
    "tel": "044-903-3200",
    "avgServed": 1156,
    "mealDays": 187,
+   "avgKcal": 822,
    "avgWastePerPersonG": 108.6
   },
   {
@@ -1216,6 +1296,7 @@
    "tel": "044-902-9600",
    "avgServed": 428,
    "mealDays": 184,
+   "avgKcal": 884,
    "avgWastePerPersonG": 122.1
   },
   {
@@ -1231,6 +1312,7 @@
    "tel": "044-868-1731",
    "avgServed": 838,
    "mealDays": 183,
+   "avgKcal": 793,
    "avgWastePerPersonG": 126.5
   },
   {
@@ -1246,6 +1328,7 @@
    "tel": "044-902-7200",
    "avgServed": 346,
    "mealDays": 182,
+   "avgKcal": 845,
    "avgWastePerPersonG": 106.9
   },
   {
@@ -1261,6 +1344,7 @@
    "tel": "044-903-2310",
    "avgServed": 862,
    "mealDays": 187,
+   "avgKcal": 807,
    "avgWastePerPersonG": 97.9
   },
   {
@@ -1276,6 +1360,7 @@
    "tel": "044-410-3400",
    "avgServed": 1036,
    "mealDays": 187,
+   "avgKcal": 917,
    "avgWastePerPersonG": 134.5
   },
   {
@@ -1291,6 +1376,7 @@
    "tel": "044-410-0303",
    "avgServed": 597,
    "mealDays": 186,
+   "avgKcal": 955,
    "avgWastePerPersonG": 128.2
   },
   {
@@ -1306,6 +1392,7 @@
    "tel": "044-903-2200",
    "avgServed": 862,
    "mealDays": 187,
+   "avgKcal": 826,
    "avgWastePerPersonG": 115.5
   },
   {
@@ -1321,6 +1408,7 @@
    "tel": "044-902-7700",
    "avgServed": 665,
    "mealDays": 187,
+   "avgKcal": 945,
    "avgWastePerPersonG": 114.6
   },
   {
@@ -1336,6 +1424,7 @@
    "tel": "044-999-7100",
    "avgServed": 955,
    "mealDays": 188,
+   "avgKcal": 850,
    "avgWastePerPersonG": 104.9
   },
   {
@@ -1351,6 +1440,7 @@
    "tel": "044-999-6300",
    "avgServed": 1060,
    "mealDays": 186,
+   "avgKcal": 905,
    "avgWastePerPersonG": 100.2
   },
   {
@@ -1366,6 +1456,7 @@
    "tel": "044-320-6641",
    "avgServed": 752,
    "mealDays": 197,
+   "avgKcal": 1119,
    "avgWastePerPersonG": 118.0
   },
   {
@@ -1381,6 +1472,7 @@
    "tel": "044-903-1000",
    "avgServed": 296,
    "mealDays": 210,
+   "avgKcal": 961,
    "avgWastePerPersonG": 125.4
   },
   {
@@ -1396,6 +1488,7 @@
    "tel": "044-410-0505",
    "avgServed": 340,
    "mealDays": 200,
+   "avgKcal": 861,
    "avgWastePerPersonG": 106.9
   },
   {
@@ -1411,6 +1504,7 @@
    "tel": "044-860-3700",
    "avgServed": 679,
    "mealDays": 190,
+   "avgKcal": 750,
    "avgWastePerPersonG": 136.2
   },
   {
@@ -1426,6 +1520,7 @@
    "tel": "044-275-4092",
    "avgServed": 229,
    "mealDays": 186,
+   "avgKcal": 932,
    "avgWastePerPersonG": 98.2
   },
   {
@@ -1441,6 +1536,7 @@
    "tel": "044-862-1083",
    "avgServed": 641,
    "mealDays": 185,
+   "avgKcal": 764,
    "avgWastePerPersonG": 106.6
   },
   {
@@ -1456,6 +1552,7 @@
    "tel": "044-902-3000",
    "avgServed": 265,
    "mealDays": 169,
+   "avgKcal": 924,
    "avgWastePerPersonG": 128.1
   },
   {
@@ -1471,6 +1568,7 @@
    "tel": "044-902-2800",
    "avgServed": 474,
    "mealDays": 185,
+   "avgKcal": 851,
    "avgWastePerPersonG": 136.8
   },
   {
@@ -1486,6 +1584,7 @@
    "tel": "044-995-8000",
    "avgServed": 809,
    "mealDays": 183,
+   "avgKcal": 871,
    "avgWastePerPersonG": 126.4
   },
   {
@@ -1501,6 +1600,7 @@
    "tel": "044-902-2200",
    "avgServed": 935,
    "mealDays": 187,
+   "avgKcal": 835,
    "avgWastePerPersonG": 119.4
   },
   {
@@ -1516,6 +1616,7 @@
    "tel": "044-902-6400",
    "avgServed": 1100,
    "mealDays": 185,
+   "avgKcal": 902,
    "avgWastePerPersonG": 131.4
   },
   {
@@ -1531,6 +1632,7 @@
    "tel": "044-903-2000",
    "avgServed": 832,
    "mealDays": 180,
+   "avgKcal": 869,
    "avgWastePerPersonG": 111.1
   },
   {
@@ -1546,6 +1648,7 @@
    "tel": "044-903-2100",
    "avgServed": 1116,
    "mealDays": 182,
+   "avgKcal": 1067,
    "avgWastePerPersonG": 111.8
   },
   {
@@ -1561,6 +1664,7 @@
    "tel": "044-410-4111",
    "avgServed": 696,
    "mealDays": 187,
+   "avgKcal": 935,
    "avgWastePerPersonG": 131.6
   },
   {
@@ -1576,6 +1680,7 @@
    "tel": "044-902-8500",
    "avgServed": 346,
    "mealDays": 188,
+   "avgKcal": 845,
    "avgWastePerPersonG": 132.9
   },
   {
@@ -1591,6 +1696,7 @@
    "tel": "044-410-2100",
    "avgServed": 300,
    "mealDays": 185,
+   "avgKcal": 784,
    "avgWastePerPersonG": 104.2
   },
   {
@@ -1606,6 +1712,7 @@
    "tel": "044-995-7100",
    "avgServed": 248,
    "mealDays": 187,
+   "avgKcal": 822,
    "avgWastePerPersonG": 132.4
   },
   {
@@ -1621,6 +1728,7 @@
    "tel": "044-999-1289",
    "avgServed": 86,
    "mealDays": 180,
+   "avgKcal": 784,
    "avgWastePerPersonG": 105.7
   },
   {
@@ -1636,6 +1744,7 @@
    "tel": "044-998-2700",
    "avgServed": null,
    "mealDays": 0,
+   "avgKcal": null,
    "avgWastePerPersonG": null
   }
  ]

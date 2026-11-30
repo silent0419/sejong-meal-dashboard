@@ -1,0 +1,78 @@
+/* 지도에서 학교 찾기 */
+:root {
+  --lv-초: #2a78d6; --lv-중: #eb6834; --lv-고: #1baf7a; --lv-특: #eda100; --lv-각: #e87ba4;
+}
+.map-page { height: 100vh; display: flex; flex-direction: column; overflow: hidden; }
+.wrap.wide { max-width: none; padding: 0 20px; }
+.logo-link { display: block; }
+.top-actions { display: flex; align-items: center; gap: 8px; }
+.back-btn { height: 40px; }
+
+.map-layout { flex: 1; display: grid; grid-template-columns: 340px 1fr; min-height: 0; }
+.side { display: flex; flex-direction: column; min-height: 0; background: var(--surface); border-right: 1px solid var(--border); }
+.side-filters { display: grid; gap: 10px; padding: 14px; border-bottom: 1px solid var(--border); }
+.side-filters .seg { width: 100%; height: 40px; }
+.side-filters .seg button { flex: 1; padding: 0 4px; font-size: .88rem; }
+.side-filters .search input { height: 40px; width: 100%; min-width: 0; }
+.legend { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: .78rem; color: var(--text-2); }
+.legend span { display: inline-flex; align-items: center; gap: 5px; }
+.side-count { margin: 0; padding: 8px 14px; font-size: .8rem; color: var(--muted); border-bottom: 1px solid var(--grid); }
+.school-list { list-style: none; margin: 0; padding: 4px 0; overflow-y: auto; flex: 1; }
+.school-list li button { display: grid; grid-template-columns: 26px 1fr auto; align-items: center; gap: 10px; width: 100%; padding: 9px 14px; border: 0; background: transparent; color: var(--text); text-align: left; font: inherit; cursor: pointer; }
+.school-list li button:hover, .school-list li button.on { background: var(--accent-wash); }
+.school-list .nm { font-weight: 600; font-size: .92rem; }
+.school-list .ad { display: block; font-size: .76rem; color: var(--muted); font-weight: 400; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.school-list .nopos { font-size: .7rem; color: var(--muted); }
+
+/* 학교급 배지 (목록·범례·지도 핀 공통) */
+.lv { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; font-size: .74rem; font-weight: 800; color: #fff; background: var(--c); flex-shrink: 0; }
+.lv.dark-text { color: #0b0b0b; }
+
+.map-wrap { position: relative; min-height: 0; }
+.map { position: absolute; inset: 0; background: var(--grid); }
+.map-notice { position: absolute; inset: 0; display: grid; place-items: center; padding: 24px; text-align: center; background: var(--page); color: var(--text-2); line-height: 1.7; }
+.map-notice .box { max-width: 520px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 22px 24px; }
+.map-notice h2 { font-size: 1.1rem; margin-bottom: 8px; color: var(--text); }
+.map-notice code { background: var(--page); padding: 1px 6px; border-radius: 4px; }
+
+/* 지도 핀 */
+.pin { position: relative; transform: translateY(-4px); cursor: pointer; }
+.pin .lv { width: 28px; height: 28px; font-size: .8rem; border: 2.5px solid #fff; box-shadow: 0 2px 6px rgba(0,0,0,.35); transition: transform .12s; }
+.pin::after { content: ""; position: absolute; left: 50%; bottom: -6px; transform: translateX(-50%); border: 6px solid transparent; border-top-color: #fff; border-bottom: 0; }
+.pin:hover .lv, .pin.on .lv { transform: scale(1.25); }
+.pin.on { z-index: 5; }
+
+/* 정보 카드 */
+.ic-wrap { padding-bottom: 44px; pointer-events: none; }
+.info-card { pointer-events: auto; position: relative; width: 280px; padding: 14px 16px 16px; border-radius: 12px; background: #fff; color: #0b0b0b; border: 1px solid rgba(11,11,11,.12); box-shadow: 0 10px 30px rgba(0,0,0,.22); font-size: .86rem; line-height: 1.5; cursor: default; white-space: normal; }
+.info-card::after { content: ""; position: absolute; left: var(--ax, 50%); bottom: -9px; transform: translateX(-50%); border: 9px solid transparent; border-top-color: #fff; border-bottom: 0; }
+.ic-wrap.below { padding-bottom: 0; padding-top: 14px; }
+.ic-wrap.below .info-card::after { bottom: auto; top: -9px; border-top: 0; border-bottom: 9px solid #fff; }
+.info-card .ic-top { display: flex; align-items: center; gap: 6px; margin-bottom: 4px; }
+.info-card .kind { font-size: .72rem; font-weight: 700; padding: 1px 8px; border-radius: 99px; color: #fff; background: var(--c); }
+.info-card .kind.dark-text { color: #0b0b0b; }
+.info-card h3 { margin: 0 0 8px; font-size: 1.12rem; font-weight: 800; letter-spacing: -0.01em; padding-right: 20px; }
+.info-card dl { display: grid; grid-template-columns: 74px 1fr; gap: 3px 8px; margin: 0 0 12px; }
+.info-card dt { color: #52514e; }
+.info-card dd { margin: 0; font-weight: 600; }
+.info-card .ic-actions { display: flex; gap: 6px; }
+.info-card .btn { height: 38px; font-size: .88rem; }
+.info-card .btn.primary { flex: 1; justify-content: center; background: #2a78d6; border-color: #2a78d6; color: #fff; }
+.info-card .btn.outline { background: #fff; color: #0b0b0b; border-color: #c3c2b7; }
+.info-card .close { position: absolute; top: 8px; right: 8px; width: 28px; height: 28px; border: 0; border-radius: 50%; background: transparent; font-size: 1.1rem; color: #52514e; cursor: pointer; }
+.info-card .close:hover { background: #f0efec; }
+
+@media (max-width: 860px) {
+  .map-page { height: auto; overflow: visible; }
+  .map-layout { grid-template-columns: 1fr; grid-template-rows: 58vh auto; }
+  .map-wrap { order: -1; min-height: 58vh; }
+  .side { border-right: 0; border-top: 1px solid var(--border); }
+  .school-list { max-height: none; overflow: visible; }
+}
+@media (max-width: 520px) {
+  .back-btn { height: 36px; padding: 0 10px; font-size: .84rem; }
+  .top-actions { flex-direction: column; align-items: flex-end; }
+  .info-card { width: 250px; }
+}
+.map-page .meta-line { display: block; }
+@media (max-width: 520px) { .map-page .meta-line { display: none; } }
