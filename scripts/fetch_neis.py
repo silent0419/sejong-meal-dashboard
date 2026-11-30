@@ -193,7 +193,7 @@ STATS_FILE = DATA / "extra" / "stats.json"   # 실제 학생수·교직원수 (�
 # ---------- 학교알리미(정보공시) OpenAPI : 학생수·교직원수 ----------
 SCHOOLINFO_URL = "https://www.schoolinfo.go.kr/openApi.do"
 SCHOOLINFO_STATUS = DATA / "extra" / "schoolinfo_status.json"   # 수집 결과 요약(키 미포함) — 점검용
-SI_KINDS = {"02": "초등학교", "03": "중학교", "04": "고등학교", "05": "특수학교", "07": "각종학교"}
+SI_KINDS = {"02": "초등학교", "03": "중학교", "04": "고등학교", "05": "특수학교", "06": "그외학교", "07": "각종학교"}
 SI_SIDO, SI_SGG = "36", "36110"   # 세종특별자치시
 
 
