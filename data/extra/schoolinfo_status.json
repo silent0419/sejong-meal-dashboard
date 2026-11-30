@@ -210,6 +210,14 @@
   },
   {
    "apiType": "09",
+   "kind": "그외학교",
+   "year": null,
+   "rows": 0,
+   "result": "해당 시도 및 시군구에 데이터가 존재하지 않습니다.",
+   "fields": []
+  },
+  {
+   "apiType": "09",
    "kind": "각종학교",
    "year": null,
    "rows": 0,
@@ -491,6 +499,14 @@
     "COL_W3",
     "COL_W4"
    ]
+  },
+  {
+   "apiType": "22",
+   "kind": "그외학교",
+   "year": null,
+   "rows": 0,
+   "result": "해당 시도 및 시군구에 데이터가 존재하지 않습니다.",
+   "fields": []
   },
   {
    "apiType": "22",
@@ -627,6 +643,14 @@
     "SUM_2",
     "SUM_3"
    ]
+  },
+  {
+   "apiType": "68",
+   "kind": "그외학교",
+   "year": null,
+   "rows": 0,
+   "result": "해당 시도 및 시군구에 데이터가 존재하지 않습니다.",
+   "fields": []
   },
   {
    "apiType": "68",
