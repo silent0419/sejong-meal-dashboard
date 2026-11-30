@@ -40,7 +40,7 @@
       <label class="field grow"><span class="flabel">학교 검색</span>
         <span class="search">
           <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-          <input id="schoolSearch" type="search" placeholder="학교명 또는 동 이름 (예: 도담)" autocomplete="off">
+          <input id="schoolSearch" type="search" placeholder="학교명·동 이름 (예: 도담)" autocomplete="off">
         </span>
       </label>
       <label class="field grow"><span class="flabel">학교 선택 <span class="count" id="schoolCount"></span></span>
@@ -49,6 +49,12 @@
       <label class="field"><span class="flabel">월</span>
         <select id="monthSel"></select>
       </label>
+      <div class="field"><span class="flabel" aria-hidden="true">&nbsp;</span>
+        <button type="button" id="mapBtn" class="map-btn">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.6" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+          지도에서 찾기
+        </button>
+      </div>
     </section>
 
     <section id="schoolInfo" class="school-hero" aria-label="선택한 학교 정보"></section>
@@ -87,12 +93,12 @@
 
     <section class="grid two">
       <article class="card">
-        <header class="card-h"><h2>일별 열량 <span class="src neis">NEIS</span></h2><span class="muted" id="kcalSub"></span></header>
+        <header class="card-h"><h2><span class="mon-chip" data-mon></span>일별 열량 <span class="src neis">NEIS</span></h2><span class="muted" id="kcalSub"></span></header>
         <div class="chart-box"><canvas id="kcalChart" aria-label="일별 열량 선 그래프" role="img"></canvas></div>
         <details class="btn-details"><summary>표로 보기</summary><div id="kcalTable" class="tbl-wrap"></div></details>
       </article>
       <article class="card">
-        <header class="card-h"><h2>월평균 영양소 <span class="src neis">NEIS</span></h2><span class="muted">기준량 = 100%</span></header>
+        <header class="card-h"><h2><span class="mon-chip" data-mon></span>월평균 영양소 <span class="src neis">NEIS</span></h2><span class="muted">기준량 = 100%</span></header>
         <div id="monthNut" class="nut-bars"></div>
         <h3 class="mini">에너지 구성비 (탄수화물 · 단백질 · 지방)</h3>
         <div id="energyMix"></div>

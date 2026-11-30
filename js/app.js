@@ -80,6 +80,7 @@
     $("#calPrev").addEventListener("click", () => moveCal(-1));
     $("#calNext").addEventListener("click", () => moveCal(1));
     $("#calToday").addEventListener("click", goToday);
+    $("#mapBtn").addEventListener("click", () => toast("지도에서 찾기 기능은 준비 중입니다."));
     let wasNarrow = window.innerWidth < 600;
     window.addEventListener("resize", () => {
       const n = window.innerWidth < 600;
@@ -175,6 +176,7 @@
     if (!state.day || !days.includes(state.day)) state.day = pickDay(days);
     state.mealType = null;
     state.calMonth = state.month;
+    document.querySelectorAll("[data-mon]").forEach((el) => { el.textContent = `${+state.month.slice(5)}월`; });
     renderKpis(days);
     renderCalendar();
     renderDay();
@@ -463,6 +465,13 @@
           borderSkipped: narrow ? "left" : "bottom", maxBarThickness: 48 }] },
       options: opts,
     });
+  }
+
+  function toast(msg) {
+    let t = $("#toast");
+    if (!t) { t = Object.assign(document.createElement("div"), { id: "toast", className: "toast" }); t.setAttribute("role", "status"); document.body.append(t); }
+    t.textContent = msg; t.classList.add("show");
+    clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove("show"), 2200);
   }
 
   function toggleTheme() {

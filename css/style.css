@@ -333,3 +333,19 @@ th { color: var(--text-2); font-weight: 600; position: sticky; top: 0; backgroun
   .h1-org { display: block; font-size: .86rem; }
   .cal-h { flex-wrap: wrap; }
 }
+
+/* ---------- 월 표시 칩 ---------- */
+.mon-chip { display: inline-block; margin-right: 8px; padding: 1px 10px; border-radius: 99px; background: var(--s1); color: #fff; font-size: .82rem; font-weight: 700; vertical-align: 1px; }
+.mon-chip:empty { display: none; }
+
+/* ---------- 지도에서 찾기 ---------- */
+.map-btn { display: inline-flex; align-items: center; gap: 6px; height: 44px; padding: 0 16px; border-radius: 10px; border: 1.5px solid var(--s1); background: var(--surface); color: var(--s1); font: inherit; font-size: .95rem; font-weight: 700; cursor: pointer; white-space: nowrap; }
+.map-btn:hover { background: var(--accent-wash); }
+.map-btn:focus-visible { outline: 3px solid var(--accent-ring); outline-offset: 1px; }
+.toast { position: fixed; left: 50%; bottom: 28px; transform: translate(-50%, 20px); opacity: 0; pointer-events: none; z-index: 20;
+  background: var(--text); color: var(--surface); padding: 10px 18px; border-radius: 99px; font-size: .9rem; font-weight: 600; transition: opacity .2s, transform .2s; }
+.toast.show { opacity: 1; transform: translate(-50%, 0); }
+@media (max-width: 520px) {
+  .map-btn { width: 100%; justify-content: center; }
+  .field:has(#mapBtn) .flabel { display: none; }
+}
