@@ -6,6 +6,7 @@
   const LEVEL_ORDER = ["초", "중", "고", "특", "각"];
   const DARK_TEXT = new Set(["특"]);            // 노란 배경 위 글자는 검정
   const SEJONG = { lat: 36.4800, lng: 127.2890 };  // 세종시청 부근
+  const MAP_LEVEL = 7;                             // 카카오맵 레벨 7 = 축척 막대 1km
   const GEO_KEY = "geo:v1";
 
   const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -56,7 +57,7 @@
     const s = byId(b.dataset.id);
     if (!state.map || !s.lat) { location.href = dashUrl(s); return; }   // 지도/좌표가 없으면 바로 대시보드로
     state.map.panTo(new kakao.maps.LatLng(s.lat, s.lng));
-    if (state.map.getLevel() > 6) state.map.setLevel(6);
+    if (state.map.getLevel() > MAP_LEVEL) state.map.setLevel(MAP_LEVEL);
     showCard(s, true);
     if (window.innerWidth <= 860) $("#map").scrollIntoView({ behavior: "smooth", block: "start" });
   });
@@ -75,12 +76,13 @@
   function cardHtml(s) {
     const rows = [
       ["주소", esc(s.address)],
+      ["전화번호", s.tel ? esc(s.tel) : "-"],
       ["학급수", s.classes ? `${fmt(s.classes)}학급 ${srcTag("NEIS")}` : "자료 없음"],
       ["학생수", s.students ? `${fmt(s.students)}명 ${srcTag(s.statsSource)}` : "자료 없음"],
       ["교직원수", s.staff ? `${fmt(s.staff)}명 ${srcTag(s.statsSource)}` : "자료 없음"],
-      s.mealDays != null && ["급식 일수", s.mealDays ? `${fmt(s.mealDays)}일 (학년도)` : "급식 자료 없음"],
-      (s.found || s.coedu) && ["구분", [s.found, s.coedu].filter(Boolean).map(esc).join(" · ")],
-      s.tel && ["전화", esc(s.tel)],
+      ["급식인원", s.avgServed ? `하루 평균 ${fmt(s.avgServed)}명 ${srcTag("NEIS")}` : "자료 없음"],
+      ["급식일수", s.mealDays ? `${fmt(s.mealDays)}일 (학년도)` : "급식 자료 없음"],
+      ["구분", [s.found, s.coedu].filter(Boolean).map(esc).join(" · ") || "-"],
     ].filter(Boolean);
     return `<div class="info-card" style="--c:var(--lv-${s.level})">
       <button type="button" class="close" aria-label="닫기">×</button>
@@ -189,10 +191,10 @@
     if (!state.map) return;
     const pts = state.schools.filter((s) => visible(s) && s.lat);
     if (!pts.length) return;
-    if (pts.length === 1) { state.map.setCenter(new kakao.maps.LatLng(pts[0].lat, pts[0].lng)); state.map.setLevel(5); return; }
-    const b = new kakao.maps.LatLngBounds();
-    pts.forEach((s) => b.extend(new kakao.maps.LatLng(s.lat, s.lng)));
-    state.map.setBounds(b, 40, 40, 40, 40);
+    // 축척은 1km로 고정하고, 보이는 학교들이 가장 많이 모인 곳(위도·경도 중앙값)을 가운데로
+    const mid = (arr) => { const a = [...arr].sort((x, y) => x - y); return a[Math.floor(a.length / 2)]; };
+    state.map.setLevel(MAP_LEVEL);
+    state.map.setCenter(new kakao.maps.LatLng(mid(pts.map((s) => s.lat)), mid(pts.map((s) => s.lng))));
   }
 
   async function initMap() {
@@ -209,7 +211,7 @@
         <b>카카오맵</b> 사용 설정이 켜져 있는지 확인해 주세요.<br><small>${esc(e.message)}</small>`);
       return;
     }
-    state.map = new kakao.maps.Map($("#map"), { center: new kakao.maps.LatLng(SEJONG.lat, SEJONG.lng), level: 8 });
+    state.map = new kakao.maps.Map($("#map"), { center: new kakao.maps.LatLng(SEJONG.lat, SEJONG.lng), level: MAP_LEVEL });
     state.map.addControl(new kakao.maps.ZoomControl(), kakao.maps.ControlPosition.RIGHT);
     kakao.maps.event.addListener(state.map, "click", () => hideCard(true));
     await geocodeMissing();
