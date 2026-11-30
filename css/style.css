@@ -167,7 +167,7 @@ th { color: var(--text-2); font-weight: 600; position: sticky; top: 0; backgroun
 .flabel { font-size: .85rem; font-weight: 600; color: var(--text); }
 .flabel .count { font-weight: 500; color: var(--muted); margin-left: 4px; }
 .seg { height: 44px; border: 1.5px solid var(--axis); border-radius: 10px; }
-.seg button { padding: 0 16px; }
+.seg button { padding: 0 14px; }
 .search { position: relative; display: block; }
 .search svg { position: absolute; left: 13px; top: 50%; transform: translateY(-50%); color: var(--muted); pointer-events: none; }
 .search input { width: 100%; padding-left: 40px; }

@@ -3,7 +3,8 @@
 (() => {
   "use strict";
   const $ = (s) => document.querySelector(s);
-  const LEVEL_NAME = { "초": "초등학교", "중": "중학교", "고": "고등학교" };
+  const LEVEL_NAME = { "초": "초등학교", "중": "중학교", "고": "고등학교", "특": "특수학교", "각": "각종학교" };
+  const LEVEL_ORDER = ["초", "중", "고", "특", "각"];
   const NUT = [
     { key: "protein", name: "단백질", unit: "g" },
     { key: "calcium", name: "칼슘", unit: "mg" },
@@ -39,7 +40,7 @@
     const match = (s) => !kw || (s.name + s.dong + LEVEL_NAME[s.level] + s.address).replace(/\s+/g, "").includes(kw);
     sel.innerHTML = "";
     let n = 0;
-    ["초", "중", "고"].forEach((lv) => {
+    LEVEL_ORDER.forEach((lv) => {
       if (state.level && lv !== state.level) return;
       const list = state.schools.filter((s) => s.level === lv && match(s));
       if (!list.length) return;
@@ -57,7 +58,7 @@
   async function init() {
     state.index = await loadJSON("data/schools.json");
     state.schools = state.index.schools;
-    $("#sourceLine").innerHTML = `<span class="meta m-hide">세종특별자치시 <b>초·중·고 ${state.schools.length}곳</b></span>
+    $("#sourceLine").innerHTML = `<span class="meta m-hide">세종특별자치시 학교 <b>${state.schools.length}곳</b></span>
       <span class="meta">📅 <b>${state.index.schoolYear}학년도</b></span>
       <span class="meta m-hide">출처 <span class="tag neis">NEIS</span> 교육정보 개방 포털</span>
       <span class="meta">🔄 업데이트 <b>${esc(state.index.updated)}</b></span>`;
@@ -129,7 +130,7 @@
     ].filter(Boolean).map((c) => `<span class="chip">${c}</span>`).join("");
     $("#schoolInfo").innerHTML = `
       <div>
-        <div class="hero-title"><span class="lv-chip">${LEVEL_NAME[s.level]}</span><h2>${esc(s.name)}</h2></div>
+        <div class="hero-title"><span class="lv-chip">${esc(s.kind || LEVEL_NAME[s.level])}</span><h2>${esc(s.name)}</h2></div>
         <div class="chips">${chips}</div>
       </div>
       <div class="hero-actions">
@@ -427,12 +428,17 @@
     const me = state.school, lv = me.level;
     const meIdx = state.schools.find((s) => s.id === me.id);
     // 같은 학교급에서 하루 평균 급식인원이 가장 가까운 10곳 + 선택 학교
-    const peers = state.schools.filter((s) => s.level === lv && s.id !== me.id && s.avgWastePerPersonG != null && s.avgServed)
+    // (특수·각종학교처럼 같은 학교급이 5곳 미만이면 전체 학교급에서 비교)
+    const ok = (s) => s.id !== me.id && s.avgWastePerPersonG != null && s.avgServed;
+    const sameLv = state.schools.filter((s) => s.level === lv && ok(s));
+    const mixed = sameLv.length < 5;
+    const peers = (mixed ? state.schools.filter(ok) : sameLv)
       .sort((a, b) => Math.abs(a.avgServed - me.avgServed) - Math.abs(b.avgServed - me.avgServed)).slice(0, 10);
     const list = [meIdx, ...peers].filter((s) => s && s.avgWastePerPersonG != null)
       .sort((a, b) => a.avgWastePerPersonG - b.avgWastePerPersonG);
     const served = peers.map((s) => s.avgServed);
-    $("#compareTitle").textContent = `규모가 비슷한 ${LEVEL_NAME[lv]} ${peers.length}곳과 잔반량 비교`;
+    $("#compareTitle").textContent = mixed ? `규모가 비슷한 학교 ${peers.length}곳과 잔반량 비교 (전체 학교급)`
+      : `규모가 비슷한 ${LEVEL_NAME[lv]} ${peers.length}곳과 잔반량 비교`;
     $("#compareSub").textContent = served.length ? `기준: 하루 평균 급식인원 (이 학교 ${fmt(me.avgServed)}명 · 비교 학교 ${fmt(Math.min(...served))}~${fmt(Math.max(...served))}명) · 학년도 누적 1인 1끼 평균 (g)` : "";
     const rank = list.findIndex((s) => s.id === me.id) + 1;
     $("#compareSub").textContent += ` · ${list.length}곳 중 잔반 적은 순 ${rank}위`;

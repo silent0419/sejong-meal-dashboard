@@ -3,7 +3,7 @@
 실행:  NEIS_API_KEY=발급키 python3 scripts/fetch_neis.py
   - 인증키는 환경변수로만 받는다. (코드·저장소에 키를 적지 말 것)
   - 대상 학교: config.json 의 "target"
-      "all"  → 세종시 초·중·고 전체 (급식 자료가 없는 학교도 목록에 포함)
+      "all"  → 세종시 초·중·고·특수·각종학교 전체 (급식 자료가 없는 학교도 목록에 포함)
       "list" → "schools" 에 적은 학교코드만
   - 학년도: config.json 의 schoolYear (예: 2026 → 2026-03-01 ~ 2027-02-28)
 
@@ -28,7 +28,10 @@ CONFIG = ROOT / "config.json"
 API = "https://open.neis.go.kr/hub/"
 OFFICE = "I10"  # 세종특별자치시교육청
 
-LEVELS = {"초등학교": "초", "중학교": "중", "고등학교": "고"}
+LEVELS = {"초등학교": "초", "중학교": "중", "고등학교": "고", "특수학교": "특", "각종학교(대안학교)": "각", "각종학교(고)": "각"}
+LEVEL_ORDER = ["초", "중", "고", "특", "각"]
+# 특수·각종학교는 학교급이 섞여 있어 영양 기준을 따로 정함 (각종학교(고)는 고등학교 기준)
+STD_KEY = {"특수학교": "중", "각종학교(대안학교)": "중", "각종학교(고)": "고"}
 # 학교급별 1끼 참고 기준(학교급식 영양관리기준 단순화)
 STANDARDS = {
     "초": {"kcal": 640, "protein": 16, "calcium": 267, "iron": 3.5, "vitA": 183, "vitC": 22},
@@ -149,7 +152,7 @@ STAPLE = re.compile(r"(밥|김치|깍두기|섞박지|겉절이|피클|무침|�
 
 def virtual_extra(code, level, meals):
     rnd = random.Random(int(hashlib.md5(code.encode()).hexdigest()[:8], 16))
-    base = {"초": 92, "중": 108, "고": 118}[level] * rnd.uniform(0.82, 1.18)
+    base = {"초": 92, "중": 108, "고": 118, "특": 120, "각": 112}[level] * rnd.uniform(0.82, 1.18)
     season = {1: 1.0, 2: 1.0, 3: 1.08, 4: 1.0, 5: 0.97, 6: 1.04, 7: 1.12, 8: 1.15, 9: 1.06, 10: 0.95, 11: 0.98, 12: 1.02}
     by_month = {}
     for d, m in meals.items():
@@ -187,9 +190,9 @@ def main():
     cfg = json.loads(CONFIG.read_text(encoding="utf-8"))
     year = cfg["schoolYear"]
     info = {r["SD_SCHUL_CODE"]: r for r in api("schoolInfo") if r["SCHUL_KND_SC_NM"] in LEVELS}
-    print(f"세종 초·중·고 {len(info)}곳 조회")
+    print(f"세종 초·중·고·특수·각종 {len(info)}곳 조회")
     if cfg.get("target", "all") == "all":
-        codes = [c for c, _ in sorted(info.items(), key=lambda x: (list(LEVELS).index(x[1]["SCHUL_KND_SC_NM"]), x[1]["SCHUL_NM"].strip()))]
+        codes = [c for c, _ in sorted(info.items(), key=lambda x: (LEVEL_ORDER.index(LEVELS[x[1]["SCHUL_KND_SC_NM"]]), x[1]["SCHUL_NM"].strip()))]
     else:
         codes = [c for c in cfg.get("schools", []) if c in info]
     meals_cache = {}
@@ -199,6 +202,7 @@ def main():
     for c in codes:
         r = info[c]
         level = LEVELS[r["SCHUL_KND_SC_NM"]]
+        std_key = STD_KEY.get(r["SCHUL_KND_SC_NM"], level)
         meals = meals_cache.get(c) or fetch_meals(c, year)
         extra_file = DATA / "extra" / f"{c}.json"
         if extra_file.exists():
@@ -210,7 +214,7 @@ def main():
             re.search(r"([가-힣]+(?:동|읍|면))(?![가-힣])", (r.get("ORG_RDNMA") or "").replace("세종특별자치시", ""))
         dong = m.group(1) if m else ""
         school = {
-            "id": c, "name": r["SCHUL_NM"].strip(), "level": level, "dong": dong,
+            "id": c, "name": r["SCHUL_NM"].strip(), "level": level, "kind": r["SCHUL_KND_SC_NM"], "dong": dong,
             "address": re.sub(r"\s+", " ", (r.get("ORG_RDNMA") or "")).strip(),
             "found": r.get("FOND_SC_NM"), "coedu": r.get("COEDU_SC_NM"),
             "homepage": r.get("HMPG_ADRES"), "tel": r.get("ORG_TELNO"),
@@ -218,7 +222,7 @@ def main():
         served = [m["served"] for m in meals.values() if m.get("served")]
         school["avgServed"] = round(sum(served) / len(served)) if served else None
         origins = dedupe_origin(meals)
-        data = dict(school, standard=STANDARDS[level], origins=origins, meals=meals, waste=waste, preference=pref, extraSource=src)
+        data = dict(school, standard=STANDARDS[std_key], standardLevel=std_key, origins=origins, meals=meals, waste=waste, preference=pref, extraSource=src)
         (DATA / "meals" / f"{c}.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         avg_waste = sum(w["perPersonG"] for w in waste) / len(waste) if waste else None
         index.append(dict(school, mealDays=len(meals), avgWastePerPersonG=round(avg_waste, 1) if avg_waste else None))
