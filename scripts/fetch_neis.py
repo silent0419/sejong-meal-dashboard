@@ -187,6 +187,21 @@ def virtual_extra(code, level, meals):
 
 
 GEO_CACHE = DATA / "geo.json"
+STATS_FILE = DATA / "extra" / "stats.json"   # 실제 학생수·교직원수 (학교알리미 등) {학교코드: {"students": 0, "staff": 0}}
+
+
+def school_stats(code, year, level, classes, avg_served):
+    """학급수: NEIS 학급정보(실제). 학생수·교직원수: NEIS 미제공 → stats.json 이 있으면 사용, 없으면 가상 추정."""
+    real = {}
+    if STATS_FILE.exists():
+        real = json.loads(STATS_FILE.read_text(encoding="utf-8")).get(code, {})
+    if real.get("students") is not None:
+        return {"classes": classes, "students": real["students"], "staff": real.get("staff"), "statsSource": "school"}
+    rnd = random.Random(int(hashlib.md5(("stats" + code).encode()).hexdigest()[:8], 16))
+    per_class = {"초": 22, "중": 25, "고": 24, "특": 5, "각": 15}[level]
+    students = round((classes or 0) * per_class * rnd.uniform(0.9, 1.08)) or (round(avg_served * 0.92) if avg_served else None)
+    staff = round(((classes or 0) * {"초": 1.6, "중": 1.9, "고": 2.1, "특": 3.2, "각": 2.4}[level] + 12) * rnd.uniform(0.9, 1.1)) if students else None
+    return {"classes": classes, "students": students, "staff": staff, "statsSource": "virtual"}
 
 
 def geocode_all(schools):
@@ -261,6 +276,8 @@ def main():
         (DATA / "meals" / f"{c}.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         avg_waste = sum(w["perPersonG"] for w in waste) / len(waste) if waste else None
         kcals = [m["kcal"] for m in meals.values() if m.get("kcal")]
+        classes = len(api("classInfo", SD_SCHUL_CODE=c, AY=str(year))) or None
+        school.update(school_stats(c, year, level, classes, school["avgServed"]))
         index.append(dict(school, mealDays=len(meals), avgKcal=round(sum(kcals) / len(kcals)) if kcals else None,
                           avgWastePerPersonG=round(avg_waste, 1) if avg_waste else None))
         print(f"  {school['name']}: 급식 {len(meals)}일")

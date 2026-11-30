@@ -45,6 +45,10 @@
 4. **앱 키 → JavaScript 키**를 `js/config.js`의 `kakaoJsKey`에 입력 (도메인 제한이 걸리는 공개용 키)
 5. (선택) **REST API 키**를 GitHub Secret `KAKAO_REST_API_KEY`로 등록하면 매일 수집 때 학교 좌표를 미리 계산해 `data/geo.json`에 저장합니다. 없으면 지도 페이지가 브라우저에서 주소→좌표 변환 후 캐시합니다.
 
+### 학급수·학생수·교직원수 (지도 정보 카드)
+- 학급수: NEIS `classInfo`(학급정보) 실제 값
+- 학생수·교직원수: NEIS 미제공 → 현재 **가상 추정값**. `data/extra/stats.json`에 `{"학교코드": {"students": 0, "staff": 0}}` 형식으로 실제 값(학교알리미 공시 등)을 넣으면 그 값을 사용합니다.
+
 ## 로고
 원본은 `img/logo.png`이고, 화면에는 배경을 투명하게 만든 `img/logo-light.png`(라이트 모드)와 글자를 밝게 바꾼 `img/logo-dark.png`(다크 모드)가 테마에 맞춰 표시됩니다.
 

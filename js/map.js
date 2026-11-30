@@ -68,11 +68,16 @@
   const byId = (id) => state.schools.find((s) => s.id === id);
 
   /* ---------- 정보 카드 ---------- */
+  const srcTag = (src) => src === "NEIS" ? `<span class="st neis">NEIS</span>`
+    : src === "school" ? `<span class="st neis">학교알리미</span>` : `<span class="st virtual">가상</span>`;
+  const shortName = (n) => n.replace(/초등학교$/, "초").replace(/중학교$/, "중").replace(/고등학교$/, "고");
+
   function cardHtml(s) {
     const rows = [
       ["주소", esc(s.address)],
-      s.avgServed && ["하루 급식", `${fmt(s.avgServed)}명`],
-      s.avgKcal && ["평균 열량", `${fmt(s.avgKcal)} kcal <span style="font-weight:400;color:#52514e">(중식)</span>`],
+      ["학급수", s.classes ? `${fmt(s.classes)}학급 ${srcTag("NEIS")}` : "자료 없음"],
+      ["학생수", s.students ? `${fmt(s.students)}명 ${srcTag(s.statsSource)}` : "자료 없음"],
+      ["교직원수", s.staff ? `${fmt(s.staff)}명 ${srcTag(s.statsSource)}` : "자료 없음"],
       s.mealDays != null && ["급식 일수", s.mealDays ? `${fmt(s.mealDays)}일 (학년도)` : "급식 자료 없음"],
       (s.found || s.coedu) && ["구분", [s.found, s.coedu].filter(Boolean).map(esc).join(" · ")],
       s.tel && ["전화", esc(s.tel)],
@@ -169,11 +174,11 @@
       if (!s.lat) continue;
       const el = document.createElement("div");
       el.className = "pin";
-      el.innerHTML = lvBadge(s.level);
+      el.innerHTML = lvBadge(s.level) + `<span class="pin-name">${esc(shortName(s.name))}</span>`;
       el.title = s.name;
       el.setAttribute("role", "button"); el.setAttribute("aria-label", `${s.name} 정보`);
-      el.addEventListener("mouseenter", () => { if (!(state.pinned && state.active === s)) showCard(s, false); });
-      el.addEventListener("mouseleave", () => { if (!state.pinned) scheduleHide(); });
+      el.addEventListener("mouseenter", () => { state.pins[s.id].setZIndex?.(6); if (!(state.pinned && state.active === s)) showCard(s, false); });
+      el.addEventListener("mouseleave", () => { state.pins[s.id].setZIndex?.(3); if (!state.pinned) scheduleHide(); });
       el.addEventListener("click", (e) => { e.stopPropagation(); showCard(s, true); });
       state.pins[s.id] = new kakao.maps.CustomOverlay({
         position: new kakao.maps.LatLng(s.lat, s.lng), content: el, yAnchor: 1, clickable: true, zIndex: 3 });

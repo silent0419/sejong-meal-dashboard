@@ -15,7 +15,7 @@
 .side-filters .seg button { flex: 1; padding: 0 4px; font-size: .88rem; }
 .side-filters .search input { height: 40px; width: 100%; min-width: 0; }
 .legend { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: .78rem; color: var(--text-2); }
-.legend span { display: inline-flex; align-items: center; gap: 5px; }
+.legend > span { display: inline-flex; align-items: center; gap: 5px; }
 .side-count { margin: 0; padding: 8px 14px; font-size: .8rem; color: var(--muted); border-bottom: 1px solid var(--grid); }
 .school-list { list-style: none; margin: 0; padding: 4px 0; overflow-y: auto; flex: 1; }
 .school-list li button { display: grid; grid-template-columns: 26px 1fr auto; align-items: center; gap: 10px; width: 100%; padding: 9px 14px; border: 0; background: transparent; color: var(--text); text-align: left; font: inherit; cursor: pointer; }
@@ -25,7 +25,7 @@
 .school-list .nopos { font-size: .7rem; color: var(--muted); }
 
 /* 학교급 배지 (목록·범례·지도 핀 공통) */
-.lv { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; font-size: .74rem; font-weight: 800; color: #fff; background: var(--c); flex-shrink: 0; }
+.lv { display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; border-radius: 50%; font-size: .74rem; font-weight: 800; line-height: 1; text-align: center; color: #fff; background: var(--c); flex-shrink: 0; box-sizing: border-box; padding: 0; }
 .lv.dark-text { color: #0b0b0b; }
 
 .map-wrap { position: relative; min-height: 0; }
@@ -76,3 +76,16 @@
 }
 .map-page .meta-line { display: block; }
 @media (max-width: 520px) { .map-page .meta-line { display: none; } }
+
+/* 핀 옆 학교명 */
+.pin-name { position: absolute; left: calc(100% + 4px); top: 50%; transform: translateY(-50%); white-space: nowrap; pointer-events: auto;
+  font-size: .72rem; font-weight: 700; color: #0b0b0b; background: rgba(255,255,255,.94); border: 1px solid rgba(11,11,11,.15);
+  border-radius: 6px; padding: 1px 6px; box-shadow: 0 1px 3px rgba(0,0,0,.18); }
+.pin:hover .pin-name, .pin.on .pin-name { background: #0b0b0b; color: #fff; border-color: #0b0b0b; z-index: 2; }
+.pin:hover, .pin.on { z-index: 5; }
+
+/* 카드 안 출처 표시 */
+.info-card dl { grid-template-columns: 64px 1fr; }
+.info-card .st { display: inline-block; margin-left: 4px; font-size: .64rem; font-weight: 700; padding: 0 6px; border-radius: 4px; vertical-align: 1px; }
+.info-card .st.neis { background: #2a78d6; color: #fff; }
+.info-card .st.virtual { background: #fab219; color: #0b0b0b; }
