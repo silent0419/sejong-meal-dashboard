@@ -4,5 +4,5 @@
  *   - REST API 키·Admin 키는 절대 여기에 넣지 마세요. (REST 키는 GitHub Secret KAKAO_REST_API_KEY)
  */
 window.APP_CONFIG = {
-  kakaoJsKey: "",
+  kakaoJsKey: "f0d689971f571dcea33808811d6774fa",
 };
