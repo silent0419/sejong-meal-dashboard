@@ -299,3 +299,37 @@ th { color: var(--text-2); font-weight: 600; position: sticky; top: 0; backgroun
   .meta.m-hide { display: none; }
   .origin-grid { grid-template-columns: 1fr; }
 }
+
+/* ---------- 월간 식단표 월 이동 ---------- */
+.cal-h { align-items: center; margin-bottom: 4px; }
+.cal-title { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 14px; }
+.cal-nav { display: inline-flex; align-items: center; gap: 4px; }
+.cal-nav strong { min-width: 96px; text-align: center; font-size: 1.02rem; font-weight: 800; font-variant-numeric: tabular-nums; }
+.nav-btn { display: inline-grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; border: 1.5px solid var(--axis); background: var(--surface); color: var(--text); cursor: pointer; padding: 0; }
+.nav-btn:hover:not(:disabled) { background: var(--accent-wash); border-color: var(--s1); color: var(--s1); }
+.nav-btn:disabled { opacity: .35; cursor: not-allowed; }
+.today-btn { height: 32px; padding: 0 12px; border-radius: 99px; border: 1.5px solid var(--s1); background: var(--surface); color: var(--s1); font: inherit; font-size: .84rem; font-weight: 700; cursor: pointer; white-space: nowrap; }
+.today-btn:hover { background: var(--accent-wash); }
+.today-btn.is-today { background: var(--s1); color: #fff; }
+.nav-btn:focus-visible, .today-btn:focus-visible { outline: 3px solid var(--accent-ring); outline-offset: 1px; }
+.cal-hint { margin: 0 0 10px; font-size: .8rem; }
+.day.today { border-color: var(--s1); border-width: 1.5px; }
+.today-dot { font-style: normal; font-size: .62rem; font-weight: 700; margin-left: 4px; padding: 0 5px; border-radius: 99px; background: var(--s1); color: #fff; vertical-align: 1px; }
+
+/* ---------- 알레르기: 월간 식단표 글자 크기에 맞춤 ---------- */
+.allergy { margin-top: 12px; padding: 9px 11px; }
+.allergy-h { font-size: .8rem; margin-bottom: 6px; gap: 6px; }
+.alg-chips { gap: 4px; }
+.alg-chip { gap: 4px; padding: 1px 8px 1px 2px; font: inherit; font-size: .74rem; line-height: 1.5; color: var(--text); }
+.alg-chip b { min-width: 16px; height: 16px; padding: 0 3px; font-size: .64rem; }
+.allergy-tip { font-size: .7rem; margin-top: 6px; }
+.allergy-none { font-size: .76rem; }
+
+/* ---------- 제목 ---------- */
+.brand-text h1 { font-size: 1.45rem; }
+.h1-org { color: var(--s1); }
+@media (max-width: 520px) {
+  .brand-text h1 { font-size: 1.12rem; }
+  .h1-org { display: block; font-size: .86rem; }
+  .cal-h { flex-wrap: wrap; }
+}

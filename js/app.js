@@ -15,7 +15,7 @@
     "복숭아", "토마토", "아황산류", "호두", "닭고기", "쇠고기", "오징어", "조개류", "잣"];
   const MEAL_ORDER = ["조식", "중식", "석식"];
 
-  const state = { level: "", index: null, schools: [], school: null, month: null, day: null, mealType: null, cache: {}, charts: {} };
+  const state = { calMonth: null, months: [], level: "", index: null, schools: [], school: null, month: null, day: null, mealType: null, cache: {}, charts: {} };
   const css = (v) => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
   const fmt = (n, d = 0) => (n == null || isNaN(n)) ? "-" :
     Number(n).toLocaleString("ko-KR", { maximumFractionDigits: d, minimumFractionDigits: d });
@@ -77,6 +77,9 @@
     }));
     $("#monthSel").addEventListener("change", (e) => { state.month = e.target.value; state.day = null; renderMonth(); });
     $("#themeBtn").addEventListener("click", toggleTheme);
+    $("#calPrev").addEventListener("click", () => moveCal(-1));
+    $("#calNext").addEventListener("click", () => moveCal(1));
+    $("#calToday").addEventListener("click", goToday);
     let wasNarrow = window.innerWidth < 600;
     window.addEventListener("resize", () => {
       const n = window.innerWidth < 600;
@@ -102,6 +105,7 @@
     const url = new URL(location.href); url.searchParams.set("school", id); history.replaceState(null, "", url);
 
     const months = [...new Set(Object.keys(state.school.meals).map((d) => d.slice(0, 7)))].sort();
+    state.months = months;
     const hasData = months.length > 0;
     $("#noData").hidden = hasData;
     $("#dataArea").hidden = !hasData;
@@ -138,17 +142,41 @@
     renderCompare();
   }
 
-  const monthDays = () => Object.keys(state.school.meals).filter((d) => d.startsWith(state.month)).sort();
+  const daysOf = (ym) => Object.keys(state.school.meals).filter((d) => d.startsWith(ym)).sort();
+  const monthDays = () => daysOf(state.month);
+  // 이번 달: 오늘(급식 없으면 오늘 이전 가장 가까운 급식일) / 다른 달: 그 달 첫 급식일
+  const pickDay = (days) => {
+    if (!days.length) return null;
+    if (days[0].slice(0, 7) !== todayISO.slice(0, 7)) return days[0];
+    return days.includes(todayISO) ? todayISO : (days.filter((d) => d <= todayISO).pop() || days[0]);
+  };
+
+  /* 월간 식단표 월 이동: 달력과 오른쪽 일일 식단만 바뀜 (상단 지표·차트는 그대로) */
+  function moveCal(step) {
+    const i = state.months.indexOf(state.calMonth) + step;
+    if (i < 0 || i >= state.months.length) return;
+    state.calMonth = state.months[i];
+    state.day = pickDay(daysOf(state.calMonth));
+    state.mealType = null;
+    renderCalendar(); renderDay();
+  }
+  function goToday() {
+    const ym = todayISO.slice(0, 7);
+    const target = state.months.includes(ym) ? ym : state.months.filter((m) => m <= ym).pop() || state.months[0];
+    state.calMonth = target;
+    state.day = pickDay(daysOf(target));
+    state.mealType = null;
+    renderCalendar(); renderDay();
+  }
 
   function renderMonth() {
     const days = monthDays();
     if (!days.length) return;
-    if (!state.day || !days.includes(state.day)) {
-      state.day = days.includes(todayISO) ? todayISO : (days.filter((d) => d <= todayISO).pop() || days[0]);
-    }
+    if (!state.day || !days.includes(state.day)) state.day = pickDay(days);
     state.mealType = null;
+    state.calMonth = state.month;
     renderKpis(days);
-    renderCalendar(days);
+    renderCalendar();
     renderDay();
     renderKcal(days);
     renderMonthNut(days);
@@ -189,10 +217,17 @@
         <div class="delta">${top ? `${fmt(top.votes)}표 · 응답자의 ${fmt(top.share, 1)}%` : ""}</div></div>`;
   }
 
-  function renderCalendar(days) {
+  function renderCalendar() {
     const cal = $("#calendar");
     cal.innerHTML = "";
-    const y = +state.month.slice(0, 4), m = +state.month.slice(5);
+    const ym = state.calMonth, i = state.months.indexOf(ym);
+    const y = +ym.slice(0, 4), m = +ym.slice(5);
+    $("#calLabel").textContent = `${y}년 ${m}월`;
+    $("#calPrev").disabled = i <= 0;
+    $("#calNext").disabled = i >= state.months.length - 1;
+    $("#calPrev").title = i > 0 ? `${+state.months[i - 1].slice(5)}월로` : "이전 달 자료 없음";
+    $("#calNext").title = i < state.months.length - 1 ? `${+state.months[i + 1].slice(5)}월로` : "다음 달 자료 없음";
+    $("#calToday").classList.toggle("is-today", state.day === todayISO);
     const last = new Date(y, m, 0).getDate();
     let first = true;
     for (let d = 1; d <= last; d++) {
@@ -202,15 +237,15 @@
       const iso = `${y}-${String(m).padStart(2, "0")}-${String(d).padStart(2, "0")}`;
       const meal = state.school.meals[iso];
       const el = document.createElement(meal ? "button" : "div");
-      el.className = "day" + (meal ? "" : " empty") + (iso === state.day ? " sel" : "");
+      el.className = "day" + (meal ? "" : " empty") + (iso === state.day ? " sel" : "") + (iso === todayISO ? " today" : "");
       if (meal) {
         el.type = "button";
-        el.innerHTML = `<div class="d"><span>${d}</span><span class="k">${meal.kcal ?? ""}</span></div>
+        el.innerHTML = `<div class="d"><span>${d}${iso === todayISO ? `<i class="today-dot">오늘</i>` : ""}</span><span class="k">${meal.kcal ?? ""}</span></div>
           <div class="m">${meal.menu.map((x) => esc(x.name)).join(" · ")}</div>`;
         el.setAttribute("aria-label", `${m}월 ${d}일 식단${meal.kcal ? `, ${meal.kcal}킬로칼로리` : ""}`);
-        el.addEventListener("click", () => { state.day = iso; state.mealType = null; renderCalendar(days); renderDay(); });
+        el.addEventListener("click", () => { state.day = iso; state.mealType = null; renderCalendar(); renderDay(); });
       } else {
-        el.innerHTML = `<div class="d"><span>${d}</span></div><div class="m">급식 없음</div>`;
+        el.innerHTML = `<div class="d"><span>${d}${iso === todayISO ? `<i class="today-dot">오늘</i>` : ""}</span></div><div class="m">급식 없음</div>`;
       }
       cal.append(el);
     }
@@ -325,7 +360,7 @@
       label: (c) => c.datasetIndex === 0 ? `열량 ${fmt(c.raw)} kcal` : `기준 ${fmt(c.raw)} kcal`,
       afterBody: (items) => s.meals[days[items[0].dataIndex]].menu.map((x) => x.name).join(", "),
     };
-    opts.onClick = (_, el) => { if (el.length) { state.day = days[el[0].index]; state.mealType = null; renderCalendar(allDays); renderDay(); } };
+    opts.onClick = (_, el) => { if (el.length) { state.day = days[el[0].index]; state.calMonth = state.month; state.mealType = null; renderCalendar(); renderDay(); } };
     draw("kcalChart", {
       type: "line",
       data: { labels, datasets: [
