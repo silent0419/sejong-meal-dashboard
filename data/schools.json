@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 09:19",
+ "updated": "2026-12-01 10:09",
  "schoolYear": 2026,
  "source": "NEIS 교육정보 개방 포털 (학교기본정보, 급식식단정보)",
  "schools": [
@@ -24,7 +24,7 @@
    "statsYear": 2026,
    "mealDays": 188,
    "avgKcal": 609,
-   "avgWastePerPersonG": 100.0
+   "avgWastePerPersonG": 100.5
   },
   {
    "id": "9300187",
@@ -47,7 +47,7 @@
    "statsYear": 2026,
    "mealDays": 188,
    "avgKcal": 655,
-   "avgWastePerPersonG": 79.1
+   "avgWastePerPersonG": 80.1
   },
   {
    "id": "9300037",
@@ -70,7 +70,7 @@
    "statsYear": 2026,
    "mealDays": 187,
    "avgKcal": 726,
-   "avgWastePerPersonG": 75.2
+   "avgWastePerPersonG": 75.8
   },
   {
    "id": "9300168",
@@ -93,7 +93,7 @@
    "statsYear": 2026,
    "mealDays": 190,
    "avgKcal": 639,
-   "avgWastePerPersonG": 99.9
+   "avgWastePerPersonG": 100.9
   },
   {
    "id": "9300214",
@@ -116,7 +116,7 @@
    "statsYear": 2026,
    "mealDays": 188,
    "avgKcal": 626,
-   "avgWastePerPersonG": 84.0
+   "avgWastePerPersonG": 84.3
   },
   {
    "id": "9300036",
@@ -139,7 +139,7 @@
    "statsYear": 2026,
    "mealDays": 190,
    "avgKcal": 644,
-   "avgWastePerPersonG": 103.8
+   "avgWastePerPersonG": 105.3
   },
   {
    "id": "9300126",
@@ -162,7 +162,7 @@
    "statsYear": 2026,
    "mealDays": 190,
    "avgKcal": 648,
-   "avgWastePerPersonG": 99.7
+   "avgWastePerPersonG": 101.0
   },
   {
    "id": "9300315",
@@ -185,7 +185,7 @@
    "statsYear": 2026,
    "mealDays": 185,
    "avgKcal": 638,
-   "avgWastePerPersonG": 93.7
+   "avgWastePerPersonG": 94.5
   },
   {
    "id": "9300285",
@@ -208,7 +208,7 @@
    "statsYear": 2026,
    "mealDays": 188,
    "avgKcal": 651,
-   "avgWastePerPersonG": 83.7
+   "avgWastePerPersonG": 84.7
   },
   {
    "id": "9300172",
@@ -254,7 +254,7 @@
    "statsYear": 2026,
    "mealDays": 185,
    "avgKcal": 593,
-   "avgWastePerPersonG": 99.5
+   "avgWastePerPersonG": 99.9
   },
   {
    "id": "9300226",
@@ -277,7 +277,7 @@
    "statsYear": 2026,
    "mealDays": 188,
    "avgKcal": 643,
-   "avgWastePerPersonG": 88.3
+   "avgWastePerPersonG": 88.8
   },
   {
    "id": "9300231",
@@ -300,7 +300,7 @@
    "statsYear": 2026,
    "mealDays": 190,
    "avgKcal": 649,
-   "avgWastePerPersonG": 77.0
+   "avgWastePerPersonG": 77.7
   },
   {
    "id": "9300105",
@@ -323,7 +323,7 @@
    "statsYear": 2026,
    "mealDays": 188,
    "avgKcal": 673,
-   "avgWastePerPersonG": 83.4
+   "avgWastePerPersonG": 84.6
   },
   {
    "id": "9300166",
@@ -346,7 +346,7 @@
    "statsYear": 2026,
    "mealDays": 186,
    "avgKcal": 655,
-   "avgWastePerPersonG": 89.1
+   "avgWastePerPersonG": 89.6
   },
   {
    "id": "9300119",
@@ -369,7 +369,7 @@
    "statsYear": 2026,
    "mealDays": 186,
    "avgKcal": 618,
-   "avgWastePerPersonG": 83.1
+   "avgWastePerPersonG": 83.8
   },
   {
    "id": "9300347",
@@ -392,7 +392,7 @@
    "statsYear": 2026,
    "mealDays": 187,
    "avgKcal": 626,
-   "avgWastePerPersonG": 88.7
+   "avgWastePerPersonG": 89.0
   },
   {
    "id": "9300236",
@@ -415,7 +415,7 @@
    "statsYear": 2026,
    "mealDays": 190,
    "avgKcal": 618,
-   "avgWastePerPersonG": 92.2
+   "avgWastePerPersonG": 92.4
   },
   {
    "id": "9300190",
@@ -438,7 +438,7 @@
    "statsYear": 2026,
    "mealDays": 187,
    "avgKcal": 628,
-   "avgWastePerPersonG": 78.3
+   "avgWastePerPersonG": 78.5
   },
   {
    "id": "9300043",
@@ -461,7 +461,7 @@
    "statsYear": 2026,
    "mealDays": 186,
    "avgKcal": 664,
-   "avgWastePerPersonG": 75.8
+   "avgWastePerPersonG": 76.3
   },
   {
    "id": "9300355",
@@ -484,7 +484,7 @@
    "statsYear": 2026,
    "mealDays": 190,
    "avgKcal": 576,
-   "avgWastePerPersonG": 100.2
+   "avgWastePerPersonG": 101.2
   },
   {
    "id": "9300211",
@@ -507,7 +507,7 @@
    "statsYear": 2026,
    "mealDays": 187,
    "avgKcal": 770,
-   "avgWastePerPersonG": 95.6
+   "avgWastePerPersonG": 96.4
   },
   {
    "id": "9300210",
@@ -530,7 +530,7 @@
    "statsYear": 2026,
    "mealDays": 185,
    "avgKcal": 574,
-   "avgWastePerPersonG": 105.0
+   "avgWastePerPersonG": 106.1
   },
   {
    "id": "9300229",
@@ -553,7 +553,7 @@
    "statsYear": 2026,
    "mealDays": 190,
    "avgKcal": 636,
-   "avgWastePerPersonG": 84.3
+   "avgWastePerPersonG": 85.0
   },
   {
    "id": "9300184",
@@ -576,7 +576,7 @@
    "statsYear": 2026,
    "mealDays": 178,
    "avgKcal": 453,
-   "avgWastePerPersonG": 79.2
+   "avgWastePerPersonG": 79.9
   },
   {
    "id": "9300194",
@@ -622,7 +622,7 @@
    "statsYear": 2026,
    "mealDays": 187,
    "avgKcal": 803,
-   "avgWastePerPersonG": 87.9
+   "avgWastePerPersonG": 88.5
   },
   {
    "id": "9300239",
@@ -645,7 +645,7 @@
    "statsYear": 2026,
    "mealDays": 186,
    "avgKcal": 611,
-   "avgWastePerPersonG": 102.0
+   "avgWastePerPersonG": 102.5
   },
   {
    "id": "9300035",
@@ -668,7 +668,7 @@
    "statsYear": 2026,
    "mealDays": 190,
    "avgKcal": 654,
-   "avgWastePerPersonG": 104.1
+   "avgWastePerPersonG": 104.3
   },
   {
    "id": "9300032",
@@ -691,7 +691,7 @@
    "statsYear": 2026,
    "mealDays": 164,
    "avgKcal": 660,
-   "avgWastePerPersonG": 81.8
+   "avgWastePerPersonG": 82.6
   },
   {
    "id": "9300115",
@@ -714,7 +714,7 @@
    "statsYear": 2026,
    "mealDays": 188,
    "avgKcal": 627,
-   "avgWastePerPersonG": 90.1
+   "avgWastePerPersonG": 91.2
   },
   {
    "id": "9300128",
@@ -737,7 +737,7 @@
    "statsYear": 2026,
    "mealDays": 190,
    "avgKcal": 666,
-   "avgWastePerPersonG": 104.8
+   "avgWastePerPersonG": 105.0
   },
   {
    "id": "9300213",
@@ -760,7 +760,7 @@
    "statsYear": 2026,
    "mealDays": 188,
    "avgKcal": 636,
-   "avgWastePerPersonG": 91.8
+   "avgWastePerPersonG": 93.1
   },
   {
    "id": "9300034",
@@ -783,7 +783,7 @@
    "statsYear": 2026,
    "mealDays": 190,
    "avgKcal": 654,
-   "avgWastePerPersonG": 106.0
+   "avgWastePerPersonG": 106.1
   },
   {
    "id": "9300029",
@@ -806,7 +806,7 @@
    "statsYear": 2026,
    "mealDays": 188,
    "avgKcal": 808,
-   "avgWastePerPersonG": 78.2
+   "avgWastePerPersonG": 79.4
   },
   {
    "id": "9300033",
@@ -829,7 +829,7 @@
    "statsYear": 2026,
    "mealDays": 187,
    "avgKcal": 672,
-   "avgWastePerPersonG": 103.4
+   "avgWastePerPersonG": 103.8
   },
   {
    "id": "9300031",
@@ -852,7 +852,7 @@
    "statsYear": 2026,
    "mealDays": 191,
    "avgKcal": 661,
-   "avgWastePerPersonG": 98.9
+   "avgWastePerPersonG": 99.3
   },
   {
    "id": "9300111",
@@ -875,7 +875,7 @@
    "statsYear": 2026,
    "mealDays": 189,
    "avgKcal": 614,
-   "avgWastePerPersonG": 93.5
+   "avgWastePerPersonG": 94.9
   },
   {
    "id": "9300121",
@@ -898,7 +898,7 @@
    "statsYear": 2026,
    "mealDays": 192,
    "avgKcal": 594,
-   "avgWastePerPersonG": 101.3
+   "avgWastePerPersonG": 102.3
   },
   {
    "id": "9300169",
@@ -921,7 +921,7 @@
    "statsYear": 2026,
    "mealDays": 188,
    "avgKcal": 646,
-   "avgWastePerPersonG": 74.6
+   "avgWastePerPersonG": 75.4
   },
   {
    "id": "9300167",
@@ -944,7 +944,7 @@
    "statsYear": 2026,
    "mealDays": 190,
    "avgKcal": 612,
-   "avgWastePerPersonG": 78.4
+   "avgWastePerPersonG": 79.2
   },
   {
    "id": "9300042",
@@ -967,7 +967,7 @@
    "statsYear": 2026,
    "mealDays": 191,
    "avgKcal": 695,
-   "avgWastePerPersonG": 78.9
+   "avgWastePerPersonG": 79.2
   },
   {
    "id": "9300041",
@@ -990,7 +990,7 @@
    "statsYear": 2026,
    "mealDays": 187,
    "avgKcal": 711,
-   "avgWastePerPersonG": 81.2
+   "avgWastePerPersonG": 81.8
   },
   {
    "id": "9300040",
@@ -1013,7 +1013,7 @@
    "statsYear": 2026,
    "mealDays": 183,
    "avgKcal": 749,
-   "avgWastePerPersonG": 77.0
+   "avgWastePerPersonG": 77.7
   },
   {
    "id": "9300038",
@@ -1059,7 +1059,7 @@
    "statsYear": 2026,
    "mealDays": 187,
    "avgKcal": 677,
-   "avgWastePerPersonG": 84.7
+   "avgWastePerPersonG": 84.9
   },
   {
    "id": "9300025",
@@ -1082,7 +1082,7 @@
    "statsYear": 2026,
    "mealDays": 187,
    "avgKcal": 671,
-   "avgWastePerPersonG": 93.5
+   "avgWastePerPersonG": 94.5
   },
   {
    "id": "9300026",
@@ -1105,7 +1105,7 @@
    "statsYear": 2026,
    "mealDays": 188,
    "avgKcal": 683,
-   "avgWastePerPersonG": 79.6
+   "avgWastePerPersonG": 80.0
   },
   {
    "id": "9300028",
@@ -1128,7 +1128,7 @@
    "statsYear": 2026,
    "mealDays": 190,
    "avgKcal": 672,
-   "avgWastePerPersonG": 79.3
+   "avgWastePerPersonG": 80.2
   },
   {
    "id": "9300170",
@@ -1151,7 +1151,7 @@
    "statsYear": 2026,
    "mealDays": 187,
    "avgKcal": 654,
-   "avgWastePerPersonG": 83.4
+   "avgWastePerPersonG": 84.1
   },
   {
    "id": "9300310",
@@ -1174,7 +1174,7 @@
    "statsYear": 2026,
    "mealDays": 186,
    "avgKcal": 605,
-   "avgWastePerPersonG": 90.6
+   "avgWastePerPersonG": 91.0
   },
   {
    "id": "9300044",
@@ -1197,7 +1197,7 @@
    "statsYear": 2026,
    "mealDays": 186,
    "avgKcal": 671,
-   "avgWastePerPersonG": 77.7
+   "avgWastePerPersonG": 78.2
   },
   {
    "id": "9300224",
@@ -1220,7 +1220,7 @@
    "statsYear": 2026,
    "mealDays": 188,
    "avgKcal": 648,
-   "avgWastePerPersonG": 103.2
+   "avgWastePerPersonG": 104.1
   },
   {
    "id": "9300087",
@@ -1266,7 +1266,7 @@
    "statsYear": 2026,
    "mealDays": 187,
    "avgKcal": 591,
-   "avgWastePerPersonG": 105.9
+   "avgWastePerPersonG": 107.6
   },
   {
    "id": "9300174",
@@ -1289,7 +1289,7 @@
    "statsYear": 2026,
    "mealDays": 186,
    "avgKcal": 899,
-   "avgWastePerPersonG": 115.4
+   "avgWastePerPersonG": 116.6
   },
   {
    "id": "9300218",
@@ -1312,7 +1312,7 @@
    "statsYear": 2026,
    "mealDays": 184,
    "avgKcal": 812,
-   "avgWastePerPersonG": 105.4
+   "avgWastePerPersonG": 107.0
   },
   {
    "id": "9300049",
@@ -1335,7 +1335,7 @@
    "statsYear": 2026,
    "mealDays": 185,
    "avgKcal": 825,
-   "avgWastePerPersonG": 121.7
+   "avgWastePerPersonG": 122.2
   },
   {
    "id": "9300286",
@@ -1381,7 +1381,7 @@
    "statsYear": 2026,
    "mealDays": 186,
    "avgKcal": 853,
-   "avgWastePerPersonG": 125.3
+   "avgWastePerPersonG": 126.6
   },
   {
    "id": "9300106",
@@ -1404,7 +1404,7 @@
    "statsYear": 2026,
    "mealDays": 187,
    "avgKcal": 809,
-   "avgWastePerPersonG": 111.2
+   "avgWastePerPersonG": 112.4
   },
   {
    "id": "9300173",
@@ -1427,7 +1427,7 @@
    "statsYear": 2026,
    "mealDays": 186,
    "avgKcal": 788,
-   "avgWastePerPersonG": 98.2
+   "avgWastePerPersonG": 99.5
   },
   {
    "id": "9300238",
@@ -1450,7 +1450,7 @@
    "statsYear": 2026,
    "mealDays": 186,
    "avgKcal": 879,
-   "avgWastePerPersonG": 120.6
+   "avgWastePerPersonG": 120.9
   },
   {
    "id": "9300217",
@@ -1473,7 +1473,7 @@
    "statsYear": 2026,
    "mealDays": 186,
    "avgKcal": 898,
-   "avgWastePerPersonG": 110.7
+   "avgWastePerPersonG": 111.8
   },
   {
    "id": "9300052",
@@ -1496,7 +1496,7 @@
    "statsYear": 2026,
    "mealDays": 184,
    "avgKcal": 917,
-   "avgWastePerPersonG": 124.2
+   "avgWastePerPersonG": 124.8
   },
   {
    "id": "9300356",
@@ -1519,7 +1519,7 @@
    "statsYear": 2026,
    "mealDays": 190,
    "avgKcal": 849,
-   "avgWastePerPersonG": 105.1
+   "avgWastePerPersonG": 106.0
   },
   {
    "id": "9300216",
@@ -1542,7 +1542,7 @@
    "statsYear": 2026,
    "mealDays": 166,
    "avgKcal": 815,
-   "avgWastePerPersonG": 89.8
+   "avgWastePerPersonG": 90.4
   },
   {
    "id": "9300123",
@@ -1565,7 +1565,7 @@
    "statsYear": 2026,
    "mealDays": 185,
    "avgKcal": 781,
-   "avgWastePerPersonG": 97.5
+   "avgWastePerPersonG": 98.5
   },
   {
    "id": "9300215",
@@ -1588,7 +1588,7 @@
    "statsYear": 2026,
    "mealDays": 187,
    "avgKcal": 851,
-   "avgWastePerPersonG": 112.8
+   "avgWastePerPersonG": 113.2
   },
   {
    "id": "9300305",
@@ -1611,7 +1611,7 @@
    "statsYear": 2026,
    "mealDays": 187,
    "avgKcal": 808,
-   "avgWastePerPersonG": 93.2
+   "avgWastePerPersonG": 93.4
   },
   {
    "id": "9300195",
@@ -1634,7 +1634,7 @@
    "statsYear": 2026,
    "mealDays": 186,
    "avgKcal": 950,
-   "avgWastePerPersonG": 104.3
+   "avgWastePerPersonG": 104.5
   },
   {
    "id": "9300116",
@@ -1657,7 +1657,7 @@
    "statsYear": 2026,
    "mealDays": 185,
    "avgKcal": 823,
-   "avgWastePerPersonG": 127.2
+   "avgWastePerPersonG": 128.8
   },
   {
    "id": "9300175",
@@ -1680,7 +1680,7 @@
    "statsYear": 2026,
    "mealDays": 186,
    "avgKcal": 895,
-   "avgWastePerPersonG": 117.5
+   "avgWastePerPersonG": 118.8
   },
   {
    "id": "9300201",
@@ -1703,7 +1703,7 @@
    "statsYear": 2026,
    "mealDays": 184,
    "avgKcal": 804,
-   "avgWastePerPersonG": 89.5
+   "avgWastePerPersonG": 90.1
   },
   {
    "id": "9300047",
@@ -1726,7 +1726,7 @@
    "statsYear": 2026,
    "mealDays": 188,
    "avgKcal": 808,
-   "avgWastePerPersonG": 103.1
+   "avgWastePerPersonG": 103.4
   },
   {
    "id": "9300048",
@@ -1749,7 +1749,7 @@
    "statsYear": 2026,
    "mealDays": 187,
    "avgKcal": 960,
-   "avgWastePerPersonG": 109.9
+   "avgWastePerPersonG": 110.8
   },
   {
    "id": "9300051",
@@ -1772,7 +1772,7 @@
    "statsYear": 2026,
    "mealDays": 181,
    "avgKcal": 709,
-   "avgWastePerPersonG": 95.8
+   "avgWastePerPersonG": 96.4
   },
   {
    "id": "9300050",
@@ -1795,7 +1795,7 @@
    "statsYear": 2026,
    "mealDays": 187,
    "avgKcal": 797,
-   "avgWastePerPersonG": 120.7
+   "avgWastePerPersonG": 120.8
   },
   {
    "id": "9300045",
@@ -1818,7 +1818,7 @@
    "statsYear": 2026,
    "mealDays": 185,
    "avgKcal": 836,
-   "avgWastePerPersonG": 121.6
+   "avgWastePerPersonG": 123.0
   },
   {
    "id": "9300176",
@@ -1841,7 +1841,7 @@
    "statsYear": 2026,
    "mealDays": 187,
    "avgKcal": 822,
-   "avgWastePerPersonG": 107.5
+   "avgWastePerPersonG": 108.6
   },
   {
    "id": "9300311",
@@ -1864,7 +1864,7 @@
    "statsYear": 2026,
    "mealDays": 184,
    "avgKcal": 884,
-   "avgWastePerPersonG": 121.6
+   "avgWastePerPersonG": 122.1
   },
   {
    "id": "9300053",
@@ -1887,7 +1887,7 @@
    "statsYear": 2026,
    "mealDays": 183,
    "avgKcal": 792,
-   "avgWastePerPersonG": 126.2
+   "avgWastePerPersonG": 126.5
   },
   {
    "id": "9300269",
@@ -1910,7 +1910,7 @@
    "statsYear": 2026,
    "mealDays": 182,
    "avgKcal": 845,
-   "avgWastePerPersonG": 106.6
+   "avgWastePerPersonG": 106.9
   },
   {
    "id": "9300178",
@@ -1933,7 +1933,7 @@
    "statsYear": 2026,
    "mealDays": 187,
    "avgKcal": 807,
-   "avgWastePerPersonG": 97.4
+   "avgWastePerPersonG": 97.9
   },
   {
    "id": "9300235",
@@ -1956,7 +1956,7 @@
    "statsYear": 2026,
    "mealDays": 187,
    "avgKcal": 917,
-   "avgWastePerPersonG": 133.6
+   "avgWastePerPersonG": 134.5
   },
   {
    "id": "9300107",
@@ -1979,7 +1979,7 @@
    "statsYear": 2026,
    "mealDays": 186,
    "avgKcal": 955,
-   "avgWastePerPersonG": 127.1
+   "avgWastePerPersonG": 128.2
   },
   {
    "id": "9300177",
@@ -2002,7 +2002,7 @@
    "statsYear": 2026,
    "mealDays": 187,
    "avgKcal": 826,
-   "avgWastePerPersonG": 114.9
+   "avgWastePerPersonG": 115.5
   },
   {
    "id": "9300265",
@@ -2025,7 +2025,7 @@
    "statsYear": 2026,
    "mealDays": 186,
    "avgKcal": 945,
-   "avgWastePerPersonG": 113.6
+   "avgWastePerPersonG": 114.6
   },
   {
    "id": "9300191",
@@ -2048,7 +2048,7 @@
    "statsYear": 2026,
    "mealDays": 188,
    "avgKcal": 850,
-   "avgWastePerPersonG": 104.5
+   "avgWastePerPersonG": 104.9
   },
   {
    "id": "9300219",
@@ -2071,7 +2071,7 @@
    "statsYear": 2026,
    "mealDays": 186,
    "avgKcal": 905,
-   "avgWastePerPersonG": 100.0
+   "avgWastePerPersonG": 100.2
   },
   {
    "id": "9300054",
@@ -2094,7 +2094,7 @@
    "statsYear": 2026,
    "mealDays": 197,
    "avgKcal": 1119,
-   "avgWastePerPersonG": 116.7
+   "avgWastePerPersonG": 118.0
   },
   {
    "id": "9300181",
@@ -2117,7 +2117,7 @@
    "statsYear": 2026,
    "mealDays": 210,
    "avgKcal": 961,
-   "avgWastePerPersonG": 123.5
+   "avgWastePerPersonG": 125.4
   },
   {
    "id": "9300108",
@@ -2140,7 +2140,7 @@
    "statsYear": 2026,
    "mealDays": 200,
    "avgKcal": 861,
-   "avgWastePerPersonG": 105.7
+   "avgWastePerPersonG": 106.9
   },
   {
    "id": "9300278",
@@ -2163,7 +2163,7 @@
    "statsYear": 2026,
    "mealDays": 190,
    "avgKcal": 750,
-   "avgWastePerPersonG": 135.8
+   "avgWastePerPersonG": 136.2
   },
   {
    "id": "9300329",
@@ -2186,7 +2186,7 @@
    "statsYear": 2026,
    "mealDays": 186,
    "avgKcal": 932,
-   "avgWastePerPersonG": 97.4
+   "avgWastePerPersonG": 98.2
   },
   {
    "id": "9300185",
@@ -2209,7 +2209,7 @@
    "statsYear": 2026,
    "mealDays": 185,
    "avgKcal": 762,
-   "avgWastePerPersonG": 105.7
+   "avgWastePerPersonG": 106.6
   },
   {
    "id": "9300233",
@@ -2232,7 +2232,7 @@
    "statsYear": 2026,
    "mealDays": 169,
    "avgKcal": 924,
-   "avgWastePerPersonG": 126.7
+   "avgWastePerPersonG": 128.1
   },
   {
    "id": "9300266",
@@ -2255,7 +2255,7 @@
    "statsYear": 2026,
    "mealDays": 185,
    "avgKcal": 851,
-   "avgWastePerPersonG": 136.6
+   "avgWastePerPersonG": 136.8
   },
   {
    "id": "9300357",
@@ -2278,7 +2278,7 @@
    "statsYear": 2026,
    "mealDays": 183,
    "avgKcal": 871,
-   "avgWastePerPersonG": 124.6
+   "avgWastePerPersonG": 126.4
   },
   {
    "id": "9300220",
@@ -2301,7 +2301,7 @@
    "statsYear": 2026,
    "mealDays": 187,
    "avgKcal": 835,
-   "avgWastePerPersonG": 118.0
+   "avgWastePerPersonG": 119.4
   },
   {
    "id": "9300117",
@@ -2324,7 +2324,7 @@
    "statsYear": 2026,
    "mealDays": 185,
    "avgKcal": 902,
-   "avgWastePerPersonG": 130.9
+   "avgWastePerPersonG": 131.4
   },
   {
    "id": "9300179",
@@ -2347,7 +2347,7 @@
    "statsYear": 2026,
    "mealDays": 180,
    "avgKcal": 870,
-   "avgWastePerPersonG": 110.7
+   "avgWastePerPersonG": 111.1
   },
   {
    "id": "9300180",
@@ -2370,7 +2370,7 @@
    "statsYear": 2026,
    "mealDays": 182,
    "avgKcal": 1067,
-   "avgWastePerPersonG": 111.5
+   "avgWastePerPersonG": 111.8
   },
   {
    "id": "9300058",
@@ -2393,7 +2393,7 @@
    "statsYear": 2026,
    "mealDays": 187,
    "avgKcal": 935,
-   "avgWastePerPersonG": 130.4
+   "avgWastePerPersonG": 131.6
   },
   {
    "id": "9300270",
@@ -2416,7 +2416,7 @@
    "statsYear": 2026,
    "mealDays": 188,
    "avgKcal": 845,
-   "avgWastePerPersonG": 130.9
+   "avgWastePerPersonG": 132.9
   },
   {
    "id": "9300188",
@@ -2439,7 +2439,7 @@
    "statsYear": 2026,
    "mealDays": 185,
    "avgKcal": 784,
-   "avgWastePerPersonG": 102.9
+   "avgWastePerPersonG": 104.2
   },
   {
    "id": "9300317",
@@ -2462,7 +2462,7 @@
    "statsYear": 2026,
    "mealDays": 187,
    "avgKcal": 822,
-   "avgWastePerPersonG": 131.7
+   "avgWastePerPersonG": 132.4
   },
   {
    "id": "9300331",
@@ -2482,7 +2482,7 @@
    "statsSource": "virtual",
    "mealDays": 180,
    "avgKcal": 784,
-   "avgWastePerPersonG": 105.5
+   "avgWastePerPersonG": 105.7
   },
   {
    "id": "9300362",
