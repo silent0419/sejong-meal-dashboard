@@ -150,6 +150,21 @@ STAPLE = re.compile(r"(밥|김치|깍두기|섞박지|겉절이|피클|무침|�
                     r"|자율|수박|사과|키위|귤|바나나|포도|딸기|토마토|오렌지|멜론|참외|자두|복숭아|파인애플|망고|^감$|^배$")
 
 
+SURVEY_MONTHS = (2, 4, 6, 8, 10, 12)   # 선호메뉴 설문: 짝수 달 15일
+
+
+def today_kst():
+    return datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).date()
+
+
+def survey_dates(today):
+    """오늘 기준 가장 최근 설문일과 다음 설문일 (짝수 달 15일)."""
+    cands = [datetime.date(y, m, 15) for y in (today.year - 1, today.year, today.year + 1) for m in SURVEY_MONTHS]
+    past = [d for d in cands if d <= today]
+    future = [d for d in cands if d > today]
+    return past[-1], future[0]
+
+
 def virtual_extra(code, level, meals):
     rnd = random.Random(int(hashlib.md5(code.encode()).hexdigest()[:8], 16))
     base = {"초": 92, "중": 108, "고": 118, "특": 120, "각": 112}[level] * rnd.uniform(0.82, 1.18)
@@ -157,33 +172,42 @@ def virtual_extra(code, level, meals):
     by_month = {}
     for d, m in meals.items():
         by_month.setdefault(d[:7], []).append(m)
-    today = datetime.date.today().isoformat()[:7]
+    today = today_kst()
+    this_month = today.isoformat()[:7]
+    # 잔반량은 월별 취합 → 전월까지만 (이번 달은 아직 집계 전)
     waste = []
     for i, ym in enumerate(sorted(by_month)):
-        if ym > today:
+        if ym >= this_month:
             continue
         days = by_month[ym]
         served = sum(m.get("served") or 0 for m in days)
         g = base * season[int(ym[5:])] * rnd.uniform(0.93, 1.07) * (1 - 0.012 * i)
         waste.append({"month": int(ym[5:]), "ym": ym, "servingDays": len(days), "servedTotal": served,
                       "perPersonG": round(g, 1), "totalKg": round(g * served / 1000, 1)})
-    # 선호메뉴 후보: 실제 식단에 나온 주찬/부찬 중 자주 나온 메뉴
+
+    # 선호메뉴 설문: 가장 최근 설문일(짝수 달 15일) 결과. 후보는 직전 2개월 동안 실제 식단에 나온 주찬/부찬
+    last, nxt = survey_dates(today)
+    start = (last - datetime.timedelta(days=61)).isoformat()
+    srnd = random.Random(int(hashlib.md5(f"{code}:{last}".encode()).hexdigest()[:8], 16))
     freq = {}
-    for m in meals.values():
+    for d, m in meals.items():
+        if not (start < d <= last.isoformat()):
+            continue
         for it in m["menu"]:
             n = re.split(r"[/&]", re.sub(r"\(.*?\)|\[.*?\]", "", it["name"]))[0].strip(" .")
             if len(n) >= 2 and not STAPLE.search(n):
                 freq[n] = freq.get(n, 0) + 1
-    cands = sorted((n for n in freq if freq[n] >= 2), key=lambda n: (-freq[n], n))[:30]
-    weights = {n: rnd.uniform(0.3, 1.0) + (0.7 if re.search(r"치킨|까스|강정|떡볶이|탕수|불고기|갈비|피자|버거|스파게티|파스타|짜장|자장|카레|마라|핫도그|닭", n) else 0) for n in cands}
+    cands = sorted(freq, key=lambda n: (-freq[n], n))[:30]
+    weights = {n: srnd.uniform(0.3, 1.0) + (0.7 if re.search(r"치킨|까스|강정|떡볶이|탕수|불고기|갈비|피자|버거|스파게티|파스타|짜장|자장|카레|마라|핫도그|닭", n) else 0) for n in cands}
     avg_served = round(sum(m.get("served") or 0 for m in meals.values()) / max(len(meals), 1))
-    respondents = int(avg_served * rnd.uniform(0.55, 0.8))
+    respondents = int(avg_served * srnd.uniform(0.55, 0.8))
     tot = sum(weights.values()) or 1
     top = sorted(weights.items(), key=lambda x: -x[1])[:10]
     prefs = [{"rank": i + 1, "menu": n, "votes": round(w / tot * respondents * 2.2), "share": round(w / tot * 220, 1)}
              for i, (n, w) in enumerate(top)]
-    return waste, {"surveyDate": "2026-10-15", "respondents": respondents,
-                   "note": "가상 설문 (실제 식단에 나온 메뉴 중 선택, 복수응답)", "top": prefs}
+    return waste, {"surveyDate": last.isoformat(), "nextSurvey": nxt.isoformat(), "respondents": respondents,
+                   "period": [start, last.isoformat()],
+                   "note": "가상 설문 (직전 2개월 식단에 나온 메뉴 중 선택, 복수응답)", "top": prefs}
 
 
 GEO_CACHE = DATA / "geo.json"

@@ -190,8 +190,12 @@
     const s = state.school, meals = days.map((d) => s.meals[d]).filter((m) => m.kcal);
     const mo = +state.month.slice(5);
     const avgKcal = meals.reduce((a, m) => a + m.kcal, 0) / (meals.length || 1);
-    const wi = s.waste.findIndex((w) => w.ym === state.month);
+    // 잔반량은 월별 취합(전월까지). 선택한 달이 아직 집계 전이면 가장 최근 집계 달을 보여 줌
+    let wi = s.waste.findIndex((w) => w.ym === state.month);
+    const latest = wi < 0 && s.waste.length && state.month > s.waste[s.waste.length - 1].ym;
+    if (latest) wi = s.waste.length - 1;
     const w = s.waste[wi], pw = wi > 0 ? s.waste[wi - 1] : null;
+    const wmo = w ? w.month : mo, wTag = latest ? ` <span class="muted">(최근 집계)</span>` : "";
     let wasteHtml;
     if (w) {
       let delta = "전월 자료 없음", cls = "";
@@ -200,13 +204,13 @@
         cls = d <= 0 ? "good" : "bad";
         delta = `${d <= 0 ? "▼" : "▲"} 전월 대비 ${fmt(Math.abs(d), 1)}% ${d <= 0 ? "감소" : "증가"}`;
       }
-      wasteHtml = `<div class="kpi"><div class="label">${mo}월 1인 1끼 잔반 ${xBadge()}</div>
+      wasteHtml = `<div class="kpi"><div class="label">${wmo}월 1인 1끼 잔반${wTag} ${xBadge()}</div>
           <div class="value">${fmt(w.perPersonG, 1)}<small>g</small></div><div class="delta ${cls}">${delta}</div></div>
-        <div class="kpi"><div class="label">${mo}월 잔반 총량 ${xBadge()}</div>
+        <div class="kpi"><div class="label">${wmo}월 잔반 총량${wTag} ${xBadge()}</div>
           <div class="value">${fmt(w.totalKg / 1000, 2)}<small>톤</small></div>
           <div class="delta">급식 ${w.servingDays}일 · 연인원 ${fmt(w.servedTotal)}명</div></div>`;
     } else {
-      wasteHtml = `<div class="kpi"><div class="label">${mo}월 잔반</div><div class="value">-</div><div class="delta">아직 집계 전인 달입니다</div></div>
+      wasteHtml = `<div class="kpi"><div class="label">${mo}월 잔반</div><div class="value">-</div><div class="delta">월별 취합 전입니다</div></div>
         <div class="kpi"><div class="label">${mo}월 급식일</div><div class="value">${days.length}<small>일</small></div><div class="delta">예정 식단 포함</div></div>`;
     }
     const top = s.preference.top[0];
@@ -217,7 +221,7 @@
       ${wasteHtml}
       <div class="kpi"><div class="label">선호메뉴 1위 ${xBadge()}</div>
         <div class="value" style="font-size:1.3rem">${esc(top ? top.menu : "-")}</div>
-        <div class="delta">${top ? `${fmt(top.votes)}표 · 응답자의 ${fmt(top.share, 1)}%` : ""}</div></div>`;
+        <div class="delta">${top ? `${fmt(top.votes)}표 · ${s.preference.surveyDate.slice(5).replace("-", "/")} 조사` : "조사 결과 없음"}</div></div>`;
   }
 
   function renderCalendar() {
@@ -393,6 +397,8 @@
 
   function renderWaste() {
     const s = state.school;
+    // 선택한 달이 아직 집계 전이면 가장 최근 집계 달을 강조
+    const hl = s.waste.some((w) => w.ym === state.month) ? state.month : (s.waste[s.waste.length - 1] || {}).ym;
     const opts = baseOpts();
     opts.plugins.tooltip.callbacks = {
       label: (c) => `1인 1끼 ${fmt(c.raw, 1)} g`,
@@ -403,7 +409,7 @@
       type: "bar",
       data: { labels: s.waste.map((w) => `${w.month}월`), datasets: [{
         data: s.waste.map((w) => w.perPersonG),
-        backgroundColor: s.waste.map((w) => w.ym === state.month ? css("--s1") : css("--other")),
+        backgroundColor: s.waste.map((w, i) => w.ym === hl ? css("--s1") : css("--other")),
         hoverBackgroundColor: css("--s1"),
         borderRadius: { topLeft: 4, topRight: 4 }, borderSkipped: "bottom", maxBarThickness: 34 }] },
       options: opts,
@@ -414,7 +420,9 @@
 
   function renderPrefs() {
     const pr = state.school.preference, max = pr.top[0]?.votes || 1;
-    $("#prefSub").textContent = `${pr.surveyDate} 설문 · 응답 ${fmt(pr.respondents)}명 · 복수응답`;
+    const md = (d) => d ? `${+d.slice(5, 7)}월 ${+d.slice(8)}일` : "";
+    $("#prefSub").textContent = `${pr.surveyDate.slice(0, 4)}년 ${md(pr.surveyDate)} 조사 · 응답 ${fmt(pr.respondents)}명 · 복수응답` +
+      (pr.nextSurvey ? ` · 다음 조사 ${md(pr.nextSurvey)}` : "");
     const row = (t) => `<li title="${esc(t.menu)}: ${fmt(t.votes)}표 (${fmt(t.share, 1)}%)">
       <span class="rk">${t.rank}</span><span class="pm">${esc(t.menu)}</span>
       <span class="track"><span class="fill" style="width:${t.votes / max * 100}%"></span></span>
