@@ -75,14 +75,15 @@
   const shortName = (n) => n.replace(/초등학교$/, "초").replace(/중학교$/, "중").replace(/고등학교$/, "고");
 
   function cardHtml(s) {
+    const real = s.statsSource && s.statsSource !== "virtual";   // 가상 추정값은 지도에 표시하지 않음
     const rows = [
       ["주소", esc(s.address)],
       ["전화번호", s.tel ? esc(s.tel) : "-"],
-      ["학급수", s.classes ? `${fmt(s.classes)}학급 ${srcTag("NEIS")}` : "자료 없음"],
-      ["학생수", s.students ? `${fmt(s.students)}명 ${srcTag(s.statsSource, s.statsYear)}` : "자료 없음"],
-      ["교직원수", s.staff ? `${fmt(s.staff)}명${s.teachers != null ? ` <span class="sub">(교원 ${fmt(s.teachers)}·직원 ${fmt(s.staffs || 0)})</span>` : ""} ${srcTag(s.statsSource, s.statsYear)}` : "자료 없음"],
-      ["급식인원", s.avgServed ? `하루 평균 ${fmt(s.avgServed)}명 ${srcTag("NEIS")}` : "자료 없음"],
-      ["급식일수", s.mealDays ? `${fmt(s.mealDays)}일 (학년도)` : "급식 자료 없음"],
+      ["학급수", s.classes ? `${fmt(s.classes)}학급 ${srcTag("NEIS")}` : "-"],
+      ["학생수", real && s.students ? `${fmt(s.students)}명 ${srcTag(s.statsSource, s.statsYear)}` : "-"],
+      ["교직원수", real && s.staff ? `${fmt(s.staff)}명${s.teachers != null ? ` <span class="sub">(교원 ${fmt(s.teachers)}·직원 ${fmt(s.staffs || 0)})</span>` : ""} ${srcTag(s.statsSource, s.statsYear)}` : "-"],
+      ["급식인원", s.avgServed ? `하루 평균 ${fmt(s.avgServed)}명 ${srcTag("NEIS")}` : "-"],
+      ["급식일수", s.mealDays ? `${fmt(s.mealDays)}일 (학년도)` : "-"],
       ["구분", [s.found, s.coedu].filter(Boolean).map(esc).join(" · ") || "-"],
     ].filter(Boolean);
     return `<div class="info-card" style="--c:var(--lv-${s.level})">

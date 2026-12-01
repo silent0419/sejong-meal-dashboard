@@ -221,8 +221,16 @@ def schoolinfo_all(year):
     09 학년별·학급별 학생수(COL_S_SUM), 22 직위별 교원 현황(COL_S), 68 직원 현황(SUM_1~3)"""
     key = os.environ.get("SCHOOLINFO_KEY", "").strip()
     if not key:
-        print("학교알리미: SCHOOLINFO_KEY 없음 → 학생수·교직원수 가상 추정")
-        return {}
+        # 키가 없으면(로컬 실행 등) 직전에 받아 둔 학교알리미 값을 그대로 유지
+        prev = {}
+        idx_file = DATA / "schools.json"
+        if idx_file.exists():
+            for x in json.loads(idx_file.read_text(encoding="utf-8")).get("schools", []):
+                if x.get("statsSource") == "schoolinfo":
+                    prev[_norm(x["name"])] = {"students": x.get("students"), "teachers": x.get("teachers"),
+                                              "staffs": x.get("staffs"), "year": x.get("statsYear")}
+        print(f"학교알리미: SCHOOLINFO_KEY 없음 → 이전 수집값 {len(prev)}곳 유지")
+        return prev
     out, status = {}, {"checked": datetime.date.today().isoformat(), "calls": []}
     for api_type in ["09", "22", "68"]:
         for kind in SI_KINDS:
