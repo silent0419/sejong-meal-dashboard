@@ -193,12 +193,22 @@
     if (!state.map) return;
     const pts = state.schools.filter((s) => visible(s) && s.lat);
     if (!pts.length) return;
-    // 보이는 학교가 모두 화면에 들어오도록 범위 맞춤 (학교 1곳이면 1km 축척으로 그 학교 중심)
+    state.map.relayout();   // 지도 영역 크기를 먼저 확정
+    // 학교 1곳이면 1km 축척으로 그 학교 중심
     if (pts.length === 1) { state.map.setLevel(MAP_LEVEL); state.map.setCenter(new kakao.maps.LatLng(pts[0].lat, pts[0].lng)); return; }
+    const lls = pts.map((s) => new kakao.maps.LatLng(s.lat, s.lng));
     const b = new kakao.maps.LatLngBounds();
-    pts.forEach((s) => b.extend(new kakao.maps.LatLng(s.lat, s.lng)));
-    // 위쪽은 정보 카드·이름표 공간, 오른쪽은 학교명 이름표 공간을 조금 더 둠
-    state.map.setBounds(b, 50, 90, 40, 40);
+    lls.forEach((ll) => b.extend(ll));
+    // 위: 핀 높이·카드, 오른쪽: 학교명 이름표 공간
+    state.map.setBounds(b, 60, 110, 40, 40);
+    // 실제로 모든 학교가 화면 안에 들어왔는지 확인하고, 아니면 한 단계씩 축소 (최대 3단계)
+    const check = (tries) => {
+      const view = state.map.getBounds?.();
+      if (!view || !view.contain) return;
+      const out = lls.some((ll) => !view.contain(ll));
+      if (out && tries > 0) { state.map.setLevel(state.map.getLevel() + 1); state.map.setCenter(b.getCenter ? b.getCenter() : lls[0]); setTimeout(() => check(tries - 1), 250); }
+    };
+    setTimeout(() => check(3), 250);
   }
 
   async function initMap() {
@@ -217,6 +227,8 @@
     }
     state.map = new kakao.maps.Map($("#map"), { center: new kakao.maps.LatLng(SEJONG.lat, SEJONG.lng), level: MAP_LEVEL });
     state.map.addControl(new kakao.maps.ZoomControl(), kakao.maps.ControlPosition.RIGHT);
+    $("#fitAll").hidden = false;
+    $("#fitAll").addEventListener("click", () => { hideCard(true); fitVisible(); });
     kakao.maps.event.addListener(state.map, "click", () => hideCard(true));
     await geocodeMissing();
     makePins();
