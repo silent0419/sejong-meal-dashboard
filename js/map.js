@@ -193,10 +193,12 @@
     if (!state.map) return;
     const pts = state.schools.filter((s) => visible(s) && s.lat);
     if (!pts.length) return;
-    // 축척은 1km로 고정하고, 보이는 학교들이 가장 많이 모인 곳(위도·경도 중앙값)을 가운데로
-    const mid = (arr) => { const a = [...arr].sort((x, y) => x - y); return a[Math.floor(a.length / 2)]; };
-    state.map.setLevel(MAP_LEVEL);
-    state.map.setCenter(new kakao.maps.LatLng(mid(pts.map((s) => s.lat)), mid(pts.map((s) => s.lng))));
+    // 보이는 학교가 모두 화면에 들어오도록 범위 맞춤 (학교 1곳이면 1km 축척으로 그 학교 중심)
+    if (pts.length === 1) { state.map.setLevel(MAP_LEVEL); state.map.setCenter(new kakao.maps.LatLng(pts[0].lat, pts[0].lng)); return; }
+    const b = new kakao.maps.LatLngBounds();
+    pts.forEach((s) => b.extend(new kakao.maps.LatLng(s.lat, s.lng)));
+    // 위쪽은 정보 카드·이름표 공간, 오른쪽은 학교명 이름표 공간을 조금 더 둠
+    state.map.setBounds(b, 50, 90, 40, 40);
   }
 
   async function initMap() {

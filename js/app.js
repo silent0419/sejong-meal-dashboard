@@ -60,7 +60,7 @@
     state.schools = state.index.schools;
     $("#sourceLine").innerHTML = `<span class="meta m-hide">세종특별자치시 학교 <b>${state.schools.length}곳</b></span>
       <span class="meta">📅 <b>${state.index.schoolYear}학년도</b></span>
-      <span class="meta m-hide">출처 <span class="tag neis">NEIS</span> 교육정보 개방 포털</span>
+      <span class="meta m-hide">출처 <span class="tag neis">NEIS</span> <span class="tag neis">학교알리미</span></span>
       <span class="meta">🔄 업데이트 <b>${esc(state.index.updated)}</b></span>`;
     updateThemeBtn();
     fillSchoolSelect();
@@ -122,15 +122,22 @@
 
     const s = state.school;
     const homeUrl = s.homepage ? (/^https?:\/\//i.test(s.homepage) ? s.homepage : "http://" + s.homepage) : "";
+    // 학급수(NEIS)·학생수·교직원수(학교알리미)는 학교 목록(schools.json)에 있음. 가상 추정값은 표시하지 않음
+    const ix = state.schools.find((x) => x.id === s.id) || {};
+    const realStats = ix.statsSource && ix.statsSource !== "virtual";
+    const counts = [
+      ix.classes && `<b>${fmt(ix.classes)}</b>학급`,
+      `학생 <b>${realStats && ix.students ? fmt(ix.students) + "명" : "-"}</b>`,
+      `교직원 <b>${realStats && ix.staff ? fmt(ix.staff) + "명" : "-"}</b>`,
+    ].filter(Boolean).join(" · ");
     const chips = [
       `📍 ${esc(s.address)}`,
-      s.found && `🏫 ${esc(s.found)}`,
-      s.coedu && `👥 ${esc(s.coedu)}`,
-      s.avgServed && `🍚 하루 평균 급식 <b>${fmt(s.avgServed)}명</b>`,
+      (s.found || s.coedu) && `🏫 ${[s.found, s.coedu].filter(Boolean).map(esc).join(" · ")}`,
+      s.avgServed && `🍚 급식 <b>${fmt(s.avgServed)}명</b>/일`,
     ].filter(Boolean).map((c) => `<span class="chip">${c}</span>`).join("");
     $("#schoolInfo").innerHTML = `
       <div>
-        <div class="hero-title"><span class="lv-chip">${esc(s.kind || LEVEL_NAME[s.level])}</span><h2>${esc(s.name)}</h2></div>
+        <div class="hero-title"><span class="lv-chip">${esc(s.kind || LEVEL_NAME[s.level])}</span><h2>${esc(s.name)}</h2><span class="hero-counts">${counts}</span></div>
         <div class="chips">${chips}</div>
       </div>
       <div class="hero-actions">
