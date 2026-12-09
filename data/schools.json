@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 16:14",
+ "updated": "2026-12-09 14:52",
  "schoolYear": 2026,
  "source": "NEIS 교육정보 개방 포털 (학교기본정보, 급식식단정보)",
  "schools": [
@@ -2084,7 +2084,7 @@
    "coedu": "남",
    "homepage": "http://sejong.sjeduhs.kr/",
    "tel": "044-320-6641",
-   "avgServed": 750,
+   "avgServed": 752,
    "classes": 29,
    "students": 740,
    "staff": 94,
@@ -2093,7 +2093,7 @@
    "statsSource": "schoolinfo",
    "statsYear": 2026,
    "mealDays": 201,
-   "avgKcal": 1116,
+   "avgKcal": 1115,
    "avgWastePerPersonG": 118.0
   },
   {
@@ -2245,7 +2245,7 @@
    "coedu": "남여공학",
    "homepage": "http://sejongjys.sjeduhs.kr",
    "tel": "044-902-2800",
-   "avgServed": 474,
+   "avgServed": 472,
    "classes": 24,
    "students": 441,
    "staff": 86,
@@ -2253,8 +2253,8 @@
    "staffs": 24,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 185,
-   "avgKcal": 851,
+   "mealDays": 186,
+   "avgKcal": 854,
    "avgWastePerPersonG": 136.8
   },
   {
@@ -2369,7 +2369,7 @@
    "statsSource": "schoolinfo",
    "statsYear": 2026,
    "mealDays": 182,
-   "avgKcal": 1067,
+   "avgKcal": 1072,
    "avgWastePerPersonG": 111.8
   },
   {
