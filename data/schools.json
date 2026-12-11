@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 18:44",
+ "updated": "2026-12-11 20:01",
  "schoolYear": 2026,
  "source": "NEIS 교육정보 개방 포털 (학교기본정보, 급식식단정보)",
  "schools": [
@@ -368,7 +368,7 @@
    "statsSource": "schoolinfo",
    "statsYear": 2026,
    "mealDays": 186,
-   "avgKcal": 618,
+   "avgKcal": 617,
    "avgWastePerPersonG": 83.8
   },
   {
@@ -520,7 +520,7 @@
    "coedu": "남여공학",
    "homepage": "http://saerom.sjedues.kr",
    "tel": "044-999-5600",
-   "avgServed": 1415,
+   "avgServed": 1413,
    "classes": 61,
    "students": 1327,
    "staff": 129,
