@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 18:36",
+ "updated": "2026-12-16 00:32",
  "schoolYear": 2026,
  "source": "NEIS 교육정보 개방 포털 (학교기본정보, 급식식단정보)",
  "schools": [
@@ -1279,7 +1279,7 @@
    "coedu": "남여공학",
    "homepage": "http://gowoon.sjedums.kr/",
    "tel": "044-903-3300",
-   "avgServed": 889,
+   "avgServed": 887,
    "classes": 31,
    "students": 837,
    "staff": 84,
@@ -1287,8 +1287,8 @@
    "staffs": 19,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 186,
-   "avgKcal": 899,
+   "mealDays": 189,
+   "avgKcal": 898,
    "avgWastePerPersonG": 116.6
   },
   {
@@ -2460,7 +2460,7 @@
    "staffs": 59,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 187,
+   "mealDays": 190,
    "avgKcal": 822,
    "avgWastePerPersonG": 132.4
   },
