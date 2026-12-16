@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 00:32",
+ "updated": "2026-12-16 18:35",
  "schoolYear": 2026,
  "source": "NEIS 교육정보 개방 포털 (학교기본정보, 급식식단정보)",
  "schools": [
@@ -206,8 +206,8 @@
    "staffs": 37,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 188,
-   "avgKcal": 651,
+   "mealDays": 190,
+   "avgKcal": 652,
    "avgWastePerPersonG": 84.7
   },
   {
@@ -267,7 +267,7 @@
    "coedu": "남여공학",
    "homepage": "http://dajeong.sjedues.kr/",
    "tel": "044-902-3800",
-   "avgServed": 1280,
+   "avgServed": 1279,
    "classes": 57,
    "students": 1203,
    "staff": 119,
@@ -275,8 +275,8 @@
    "staffs": 36,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 188,
-   "avgKcal": 643,
+   "mealDays": 190,
+   "avgKcal": 644,
    "avgWastePerPersonG": 88.8
   },
   {
@@ -405,7 +405,7 @@
    "coedu": "남여공학",
    "homepage": "http://bangok.sjedues.kr",
    "tel": "044-410-6000",
-   "avgServed": 1034,
+   "avgServed": 1033,
    "classes": 46,
    "students": 952,
    "staff": 111,
@@ -759,7 +759,7 @@
    "statsSource": "schoolinfo",
    "statsYear": 2026,
    "mealDays": 188,
-   "avgKcal": 634,
+   "avgKcal": 633,
    "avgWastePerPersonG": 93.1
   },
   {
@@ -1196,7 +1196,7 @@
    "statsSource": "schoolinfo",
    "statsYear": 2026,
    "mealDays": 186,
-   "avgKcal": 670,
+   "avgKcal": 668,
    "avgWastePerPersonG": 78.2
   },
   {
@@ -1311,7 +1311,7 @@
    "statsSource": "schoolinfo",
    "statsYear": 2026,
    "mealDays": 182,
-   "avgKcal": 813,
+   "avgKcal": 812,
    "avgWastePerPersonG": 107.0
   },
   {
@@ -2162,7 +2162,7 @@
    "statsSource": "schoolinfo",
    "statsYear": 2026,
    "mealDays": 190,
-   "avgKcal": 751,
+   "avgKcal": 749,
    "avgWastePerPersonG": 136.2
   },
   {
@@ -2369,7 +2369,7 @@
    "statsSource": "schoolinfo",
    "statsYear": 2026,
    "mealDays": 182,
-   "avgKcal": 1073,
+   "avgKcal": 1074,
    "avgWastePerPersonG": 111.8
   },
   {
