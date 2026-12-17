@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 18:35",
+ "updated": "2026-12-17 10:53",
  "schoolYear": 2026,
  "source": "NEIS 교육정보 개방 포털 (학교기본정보, 급식식단정보)",
  "schools": [
@@ -414,7 +414,7 @@
    "statsSource": "schoolinfo",
    "statsYear": 2026,
    "mealDays": 190,
-   "avgKcal": 618,
+   "avgKcal": 617,
    "avgWastePerPersonG": 92.4
   },
   {
@@ -1127,7 +1127,7 @@
    "statsSource": "schoolinfo",
    "statsYear": 2026,
    "mealDays": 190,
-   "avgKcal": 672,
+   "avgKcal": 673,
    "avgWastePerPersonG": 80.2
   },
   {
@@ -1532,7 +1532,7 @@
    "coedu": "남여공학",
    "homepage": "http://saetteum.sjedums.kr/index.do?sso=ok",
    "tel": "044-999-5900",
-   "avgServed": 707,
+   "avgServed": 706,
    "classes": 24,
    "students": 657,
    "staff": 67,
@@ -1540,8 +1540,8 @@
    "staffs": 16,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 171,
-   "avgKcal": 817,
+   "mealDays": 184,
+   "avgKcal": 819,
    "avgWastePerPersonG": 90.4
   },
   {
