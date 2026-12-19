@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 09:40",
+ "updated": "2026-12-19 09:35",
  "schoolYear": 2026,
  "source": "NEIS 교육정보 개방 포털 (학교기본정보, 급식식단정보)",
  "schools": [
@@ -620,8 +620,8 @@
    "staffs": 8,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 187,
-   "avgKcal": 803,
+   "mealDays": 190,
+   "avgKcal": 804,
    "avgWastePerPersonG": 88.5
   },
   {
@@ -704,7 +704,7 @@
    "coedu": "남여공학",
    "homepage": "http://areum.sjedues.kr/index.do",
    "tel": "044-998-1845",
-   "avgServed": 939,
+   "avgServed": 938,
    "classes": 41,
    "students": 851,
    "staff": 97,
@@ -712,7 +712,7 @@
    "staffs": 25,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 188,
+   "mealDays": 190,
    "avgKcal": 627,
    "avgWastePerPersonG": 91.2
   },
@@ -1057,8 +1057,8 @@
    "staffs": 16,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 187,
-   "avgKcal": 677,
+   "mealDays": 190,
+   "avgKcal": 680,
    "avgWastePerPersonG": 84.9
   },
   {
@@ -1609,8 +1609,8 @@
    "staffs": 16,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 187,
-   "avgKcal": 808,
+   "mealDays": 188,
+   "avgKcal": 809,
    "avgWastePerPersonG": 93.4
   },
   {
@@ -2162,7 +2162,7 @@
    "statsSource": "schoolinfo",
    "statsYear": 2026,
    "mealDays": 190,
-   "avgKcal": 749,
+   "avgKcal": 748,
    "avgWastePerPersonG": 136.2
   },
   {
