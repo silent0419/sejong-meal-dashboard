@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 09:30",
+ "updated": "2026-12-22 11:48",
  "schoolYear": 2026,
  "source": "NEIS 교육정보 개방 포털 (학교기본정보, 급식식단정보)",
  "schools": [
@@ -827,7 +827,7 @@
    "staffs": 12,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 187,
+   "mealDays": 190,
    "avgKcal": 672,
    "avgWastePerPersonG": 103.8
   },
@@ -1195,7 +1195,7 @@
    "staffs": 20,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 186,
+   "mealDays": 189,
    "avgKcal": 668,
    "avgWastePerPersonG": 78.2
   },
@@ -1793,7 +1793,7 @@
    "staffs": 12,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 187,
+   "mealDays": 190,
    "avgKcal": 797,
    "avgWastePerPersonG": 120.8
   },
@@ -1886,7 +1886,7 @@
    "statsSource": "schoolinfo",
    "statsYear": 2026,
    "mealDays": 187,
-   "avgKcal": 794,
+   "avgKcal": 795,
    "avgWastePerPersonG": 126.5
   },
   {
