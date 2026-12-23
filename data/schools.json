@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 11:48",
+ "updated": "2026-12-23 10:31",
  "schoolYear": 2026,
  "source": "NEIS 교육정보 개방 포털 (학교기본정보, 급식식단정보)",
  "schools": [
@@ -106,7 +106,7 @@
    "coedu": "남여공학",
    "homepage": "http://geulbeot.sjedues.kr",
    "tel": "044-999-5300",
-   "avgServed": 924,
+   "avgServed": 923,
    "classes": 41,
    "students": 849,
    "staff": 92,
@@ -114,7 +114,7 @@
    "staffs": 28,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 188,
+   "mealDays": 190,
    "avgKcal": 626,
    "avgWastePerPersonG": 84.3
   },
@@ -1670,7 +1670,7 @@
    "coedu": "남여공학",
    "homepage": "http://yangji.sjedums.kr ",
    "tel": "044-903-3000",
-   "avgServed": 806,
+   "avgServed": 805,
    "classes": 27,
    "students": 759,
    "staff": 80,
@@ -1678,7 +1678,7 @@
    "staffs": 20,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 186,
+   "mealDays": 190,
    "avgKcal": 895,
    "avgWastePerPersonG": 118.8
   },
@@ -2207,8 +2207,8 @@
    "staffs": 27,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 185,
-   "avgKcal": 762,
+   "mealDays": 189,
+   "avgKcal": 763,
    "avgWastePerPersonG": 106.6
   },
   {
