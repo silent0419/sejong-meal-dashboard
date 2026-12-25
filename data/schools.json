@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 10:31",
+ "updated": "2026-12-25 10:26",
  "schoolYear": 2026,
  "source": "NEIS 교육정보 개방 포털 (학교기본정보, 급식식단정보)",
  "schools": [
@@ -644,7 +644,7 @@
    "statsSource": "schoolinfo",
    "statsYear": 2026,
    "mealDays": 186,
-   "avgKcal": 611,
+   "avgKcal": 612,
    "avgWastePerPersonG": 102.5
   },
   {
@@ -1172,8 +1172,8 @@
    "staffs": 27,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 186,
-   "avgKcal": 605,
+   "mealDays": 190,
+   "avgKcal": 606,
    "avgWastePerPersonG": 91.0
   },
   {
@@ -1348,7 +1348,7 @@
    "coedu": "남여공학",
    "homepage": "http://naseong.sjedums.kr",
    "tel": "044-902-0800",
-   "avgServed": 639,
+   "avgServed": 638,
    "classes": 22,
    "students": 586,
    "staff": 70,
@@ -1356,8 +1356,8 @@
    "staffs": 16,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 184,
-   "avgKcal": 829,
+   "mealDays": 189,
+   "avgKcal": 831,
    "avgWastePerPersonG": 117.8
   },
   {
@@ -1624,7 +1624,7 @@
    "coedu": "남여공학",
    "homepage": "http://sodam.sjedums.kr",
    "tel": "044-905-0200",
-   "avgServed": 680,
+   "avgServed": 679,
    "classes": 23,
    "students": 617,
    "staff": 65,
@@ -1632,7 +1632,7 @@
    "staffs": 16,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 186,
+   "mealDays": 189,
    "avgKcal": 950,
    "avgWastePerPersonG": 104.5
   },
@@ -1969,7 +1969,7 @@
    "coedu": "남여공학",
    "homepage": "http://dodam.sjeduhs.kr",
    "tel": "044-410-0303",
-   "avgServed": 597,
+   "avgServed": 594,
    "classes": 24,
    "students": 648,
    "staff": 77,
@@ -1977,8 +1977,8 @@
    "staffs": 17,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 186,
-   "avgKcal": 955,
+   "mealDays": 191,
+   "avgKcal": 963,
    "avgWastePerPersonG": 128.2
   },
   {
@@ -2107,7 +2107,7 @@
    "coedu": "남여공학",
    "homepage": "http://sasa.sjeduhs.kr/",
    "tel": "044-903-1000",
-   "avgServed": 296,
+   "avgServed": 291,
    "classes": 18,
    "students": 262,
    "staff": 100,
@@ -2115,8 +2115,8 @@
    "staffs": 32,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 210,
-   "avgKcal": 961,
+   "mealDays": 215,
+   "avgKcal": 963,
    "avgWastePerPersonG": 125.4
   },
   {
@@ -2254,7 +2254,7 @@
    "statsSource": "schoolinfo",
    "statsYear": 2026,
    "mealDays": 186,
-   "avgKcal": 855,
+   "avgKcal": 854,
    "avgWastePerPersonG": 136.8
   },
   {
