@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 09:54",
+ "updated": "2026-12-28 10:13",
  "schoolYear": 2026,
  "source": "NEIS 교육정보 개방 포털 (학교기본정보, 급식식단정보)",
  "schools": [
@@ -1946,7 +1946,7 @@
    "coedu": "남여공학",
    "homepage": "http://dajeong.sjeduhs.kr",
    "tel": "044-410-3400",
-   "avgServed": 1036,
+   "avgServed": 1034,
    "classes": 36,
    "students": 968,
    "staff": 115,
@@ -1954,8 +1954,8 @@
    "staffs": 27,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 187,
-   "avgKcal": 917,
+   "mealDays": 190,
+   "avgKcal": 918,
    "avgWastePerPersonG": 134.5
   },
   {
