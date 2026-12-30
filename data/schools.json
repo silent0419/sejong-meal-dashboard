@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 12:48",
+ "updated": "2026-12-30 11:00",
  "schoolYear": 2026,
  "source": "NEIS 교육정보 개방 포털 (학교기본정보, 급식식단정보)",
  "schools": [
@@ -22,8 +22,8 @@
    "staffs": 23,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 188,
-   "avgKcal": 609,
+   "mealDays": 190,
+   "avgKcal": 608,
    "avgWastePerPersonG": 100.5
   },
   {
@@ -68,7 +68,7 @@
    "staffs": 13,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 187,
+   "mealDays": 190,
    "avgKcal": 726,
    "avgWastePerPersonG": 75.8
   },
@@ -129,7 +129,7 @@
    "coedu": "남여공학",
    "homepage": "http://kumnam.sjedues.kr/",
    "tel": "044-866-9715",
-   "avgServed": 233,
+   "avgServed": 225,
    "classes": 12,
    "students": 162,
    "staff": 39,
@@ -137,8 +137,8 @@
    "staffs": 18,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 190,
-   "avgKcal": 644,
+   "mealDays": 207,
+   "avgKcal": 653,
    "avgWastePerPersonG": 105.3
   },
   {
@@ -183,8 +183,8 @@
    "staffs": 28,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 185,
-   "avgKcal": 638,
+   "mealDays": 190,
+   "avgKcal": 640,
    "avgWastePerPersonG": 94.5
   },
   {
@@ -229,8 +229,8 @@
    "staffs": 19,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 186,
-   "avgKcal": 645,
+   "mealDays": 190,
+   "avgKcal": 648,
    "avgWastePerPersonG": 100.7
   },
   {
@@ -252,7 +252,7 @@
    "staffs": 19,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 185,
+   "mealDays": 190,
    "avgKcal": 593,
    "avgWastePerPersonG": 99.9
   },
@@ -321,8 +321,8 @@
    "staffs": 23,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 188,
-   "avgKcal": 673,
+   "mealDays": 190,
+   "avgKcal": 672,
    "avgWastePerPersonG": 84.6
   },
   {
@@ -336,7 +336,7 @@
    "coedu": "남여공학",
    "homepage": "http://duru.sjedues.kr/",
    "tel": "044-903-2700",
-   "avgServed": 1021,
+   "avgServed": 1020,
    "classes": 45,
    "students": 935,
    "staff": 102,
@@ -344,7 +344,7 @@
    "staffs": 28,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 186,
+   "mealDays": 190,
    "avgKcal": 654,
    "avgWastePerPersonG": 89.6
   },
@@ -367,8 +367,8 @@
    "staffs": 19,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 186,
-   "avgKcal": 617,
+   "mealDays": 190,
+   "avgKcal": 618,
    "avgWastePerPersonG": 83.8
   },
   {
@@ -390,7 +390,7 @@
    "staffs": 26,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 187,
+   "mealDays": 190,
    "avgKcal": 626,
    "avgWastePerPersonG": 89.0
   },
@@ -428,7 +428,7 @@
    "coedu": "남여공학",
    "homepage": "http://boram.sjedues.kr/",
    "tel": "044-903-0300",
-   "avgServed": 923,
+   "avgServed": 922,
    "classes": 40,
    "students": 858,
    "staff": 100,
@@ -436,8 +436,8 @@
    "staffs": 29,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 187,
-   "avgKcal": 628,
+   "mealDays": 190,
+   "avgKcal": 629,
    "avgWastePerPersonG": 78.5
   },
   {
@@ -459,7 +459,7 @@
    "staffs": 11,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 186,
+   "mealDays": 190,
    "avgKcal": 664,
    "avgWastePerPersonG": 76.3
   },
@@ -505,7 +505,7 @@
    "staffs": 21,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 187,
+   "mealDays": 190,
    "avgKcal": 770,
    "avgWastePerPersonG": 96.4
   },
@@ -520,7 +520,7 @@
    "coedu": "남여공학",
    "homepage": "http://saerom.sjedues.kr",
    "tel": "044-999-5600",
-   "avgServed": 1413,
+   "avgServed": 1412,
    "classes": 61,
    "students": 1327,
    "staff": 129,
@@ -528,8 +528,8 @@
    "staffs": 33,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 185,
-   "avgKcal": 574,
+   "mealDays": 190,
+   "avgKcal": 575,
    "avgWastePerPersonG": 106.1
   },
   {
@@ -566,7 +566,7 @@
    "coedu": "남여공학",
    "homepage": "http://ygdowon.sjedues.kr/",
    "tel": "044-960-8600",
-   "avgServed": 531,
+   "avgServed": 530,
    "classes": 28,
    "students": 479,
    "staff": 63,
@@ -574,8 +574,8 @@
    "staffs": 16,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 178,
-   "avgKcal": 452,
+   "mealDays": 180,
+   "avgKcal": 449,
    "avgWastePerPersonG": 79.9
   },
   {
@@ -589,7 +589,7 @@
    "coedu": "남여공학",
    "homepage": "http://sodam.sjedues.kr/",
    "tel": "044-861-7300",
-   "avgServed": 1184,
+   "avgServed": 1183,
    "classes": 55,
    "students": 1084,
    "staff": 119,
@@ -597,7 +597,7 @@
    "staffs": 32,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 188,
+   "mealDays": 190,
    "avgKcal": 617,
    "avgWastePerPersonG": 88.3
   },
@@ -681,7 +681,7 @@
    "coedu": "남여공학",
    "homepage": "http://ssr.sjedues.kr",
    "tel": "044-863-0250",
-   "avgServed": 198,
+   "avgServed": 192,
    "classes": 6,
    "students": 36,
    "staff": 21,
@@ -689,7 +689,7 @@
    "staffs": 7,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 164,
+   "mealDays": 182,
    "avgKcal": 660,
    "avgWastePerPersonG": 82.6
   },
@@ -750,7 +750,7 @@
    "coedu": "남여공학",
    "homepage": "http://yeoul.sjedues.kr",
    "tel": "044-999-6100",
-   "avgServed": 780,
+   "avgServed": 779,
    "classes": 36,
    "students": 719,
    "staff": 79,
@@ -758,8 +758,8 @@
    "staffs": 22,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 188,
-   "avgKcal": 633,
+   "mealDays": 190,
+   "avgKcal": 635,
    "avgWastePerPersonG": 93.1
   },
   {
@@ -804,8 +804,8 @@
    "staffs": 12,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 188,
-   "avgKcal": 808,
+   "mealDays": 190,
+   "avgKcal": 807,
    "avgWastePerPersonG": 79.4
   },
   {
@@ -842,7 +842,7 @@
    "coedu": "남여공학",
    "homepage": "http://yeonseo.sjedues.kr",
    "tel": "044-867-7032",
-   "avgServed": 197,
+   "avgServed": 192,
    "classes": 10,
    "students": 151,
    "staff": 36,
@@ -850,7 +850,7 @@
    "staffs": 13,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 191,
+   "mealDays": 209,
    "avgKcal": 661,
    "avgWastePerPersonG": 99.3
   },
@@ -873,8 +873,8 @@
    "staffs": 17,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 189,
-   "avgKcal": 614,
+   "mealDays": 192,
+   "avgKcal": 615,
    "avgWastePerPersonG": 94.9
   },
   {
@@ -888,7 +888,7 @@
    "coedu": "남여공학",
    "homepage": "https://yeonyang.sjedues.kr/",
    "tel": "044-998-4202",
-   "avgServed": 1265,
+   "avgServed": 1203,
    "classes": 53,
    "students": 1138,
    "staff": 122,
@@ -896,8 +896,8 @@
    "staffs": 34,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 192,
-   "avgKcal": 592,
+   "mealDays": 207,
+   "avgKcal": 603,
    "avgWastePerPersonG": 102.3
   },
   {
@@ -911,7 +911,7 @@
    "coedu": "남여공학",
    "homepage": "http://onbit.sjedues.kr",
    "tel": "044-903-3700",
-   "avgServed": 670,
+   "avgServed": 669,
    "classes": 29,
    "students": 602,
    "staff": 78,
@@ -919,8 +919,8 @@
    "staffs": 24,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 188,
-   "avgKcal": 646,
+   "mealDays": 190,
+   "avgKcal": 647,
    "avgWastePerPersonG": 75.4
   },
   {
@@ -988,8 +988,8 @@
    "staffs": 12,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 187,
-   "avgKcal": 711,
+   "mealDays": 192,
+   "avgKcal": 713,
    "avgWastePerPersonG": 81.8
   },
   {
@@ -1011,8 +1011,8 @@
    "staffs": 10,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 183,
-   "avgKcal": 747,
+   "mealDays": 187,
+   "avgKcal": 750,
    "avgWastePerPersonG": 77.7
   },
   {
@@ -1034,7 +1034,7 @@
    "staffs": 19,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 186,
+   "mealDays": 190,
    "avgKcal": 703,
    "avgWastePerPersonG": 94.5
   },
@@ -1080,7 +1080,7 @@
    "staffs": 23,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 187,
+   "mealDays": 190,
    "avgKcal": 671,
    "avgWastePerPersonG": 94.5
   },
@@ -1103,8 +1103,8 @@
    "staffs": 12,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 188,
-   "avgKcal": 684,
+   "mealDays": 190,
+   "avgKcal": 686,
    "avgWastePerPersonG": 80.0
   },
   {
@@ -1141,7 +1141,7 @@
    "coedu": "남여공학",
    "homepage": "http://jongchon.sjedues.kr",
    "tel": "044-903-3600",
-   "avgServed": 760,
+   "avgServed": 759,
    "classes": 34,
    "students": 696,
    "staff": 91,
@@ -1149,7 +1149,7 @@
    "staffs": 30,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 187,
+   "mealDays": 190,
    "avgKcal": 654,
    "avgWastePerPersonG": 84.1
   },
@@ -1218,8 +1218,8 @@
    "staffs": 32,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 188,
-   "avgKcal": 648,
+   "mealDays": 190,
+   "avgKcal": 650,
    "avgWastePerPersonG": 104.1
   },
   {
@@ -1256,7 +1256,7 @@
    "coedu": "남여공학",
    "homepage": "http://haemil.sjedues.kr/",
    "tel": "044-902-9900",
-   "avgServed": 1311,
+   "avgServed": 1310,
    "classes": 55,
    "students": 1206,
    "staff": 130,
@@ -1264,7 +1264,7 @@
    "staffs": 38,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 187,
+   "mealDays": 190,
    "avgKcal": 591,
    "avgWastePerPersonG": 107.6
   },
@@ -1302,7 +1302,7 @@
    "coedu": "남여공학",
    "homepage": "http://geulbeot.sjedums.kr",
    "tel": "0449996900",
-   "avgServed": 431,
+   "avgServed": 430,
    "classes": 15,
    "students": 388,
    "staff": 55,
@@ -1310,8 +1310,8 @@
    "staffs": 15,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 182,
-   "avgKcal": 812,
+   "mealDays": 189,
+   "avgKcal": 811,
    "avgWastePerPersonG": 107.0
   },
   {
@@ -1325,7 +1325,7 @@
    "coedu": "남여공학",
    "homepage": "geumho.sjedums.kr",
    "tel": "044-850-0400",
-   "avgServed": 591,
+   "avgServed": 589,
    "classes": 21,
    "students": 538,
    "staff": 68,
@@ -1333,8 +1333,8 @@
    "staffs": 18,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 185,
-   "avgKcal": 825,
+   "mealDays": 190,
+   "avgKcal": 826,
    "avgWastePerPersonG": 122.2
   },
   {
@@ -1371,7 +1371,7 @@
    "coedu": "남여공학",
    "homepage": "http://dajeong.sjedums.kr/",
    "tel": "044-902-1800",
-   "avgServed": 1007,
+   "avgServed": 1006,
    "classes": 35,
    "students": 932,
    "staff": 98,
@@ -1379,8 +1379,8 @@
    "staffs": 22,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 186,
-   "avgKcal": 850,
+   "mealDays": 190,
+   "avgKcal": 849,
    "avgWastePerPersonG": 126.6
   },
   {
@@ -1394,7 +1394,7 @@
    "coedu": "남여공학",
    "homepage": "http://dodam.sjedums.kr",
    "tel": "044-410-0205",
-   "avgServed": 674,
+   "avgServed": 673,
    "classes": 23,
    "students": 618,
    "staff": 67,
@@ -1402,7 +1402,7 @@
    "staffs": 17,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 187,
+   "mealDays": 189,
    "avgKcal": 809,
    "avgWastePerPersonG": 112.4
   },
@@ -1417,7 +1417,7 @@
    "coedu": "남여공학",
    "homepage": "http://duru.sjedums.kr",
    "tel": "044-903-3100",
-   "avgServed": 1066,
+   "avgServed": 1064,
    "classes": 37,
    "students": 1003,
    "staff": 106,
@@ -1425,7 +1425,7 @@
    "staffs": 25,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 186,
+   "mealDays": 191,
    "avgKcal": 788,
    "avgWastePerPersonG": 99.5
   },
@@ -1440,7 +1440,7 @@
    "coedu": "남여공학",
    "homepage": "http://bangok.sjedums.kr/",
    "tel": "044-410-3600",
-   "avgServed": 567,
+   "avgServed": 566,
    "classes": 20,
    "students": 519,
    "staff": 62,
@@ -1448,8 +1448,8 @@
    "staffs": 16,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 186,
-   "avgKcal": 879,
+   "mealDays": 189,
+   "avgKcal": 882,
    "avgWastePerPersonG": 120.9
   },
   {
@@ -1463,7 +1463,7 @@
    "coedu": "남여공학",
    "homepage": "http://boram.sjedums.kr",
    "tel": "044-999-6400",
-   "avgServed": 944,
+   "avgServed": 943,
    "classes": 32,
    "students": 862,
    "staff": 90,
@@ -1471,8 +1471,8 @@
    "staffs": 19,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 186,
-   "avgKcal": 898,
+   "mealDays": 190,
+   "avgKcal": 897,
    "avgWastePerPersonG": 111.8
   },
   {
@@ -1494,8 +1494,8 @@
    "staffs": 9,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 184,
-   "avgKcal": 917,
+   "mealDays": 187,
+   "avgKcal": 921,
    "avgWastePerPersonG": 124.8
   },
   {
@@ -1540,8 +1540,8 @@
    "staffs": 16,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 184,
-   "avgKcal": 819,
+   "mealDays": 188,
+   "avgKcal": 818,
    "avgWastePerPersonG": 90.4
   },
   {
@@ -1555,7 +1555,7 @@
    "coedu": "남여공학",
    "homepage": "http://saerom.sjedums.kr",
    "tel": "044-998-2650",
-   "avgServed": 877,
+   "avgServed": 876,
    "classes": 30,
    "students": 828,
    "staff": 87,
@@ -1563,8 +1563,8 @@
    "staffs": 21,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 185,
-   "avgKcal": 781,
+   "mealDays": 190,
+   "avgKcal": 782,
    "avgWastePerPersonG": 98.5
   },
   {
@@ -1647,7 +1647,7 @@
    "coedu": "남여공학",
    "homepage": "http://areum.sjedums.kr",
    "tel": "044-902-1000",
-   "avgServed": 1017,
+   "avgServed": 1014,
    "classes": 49,
    "students": 1345,
    "staff": 140,
@@ -1655,7 +1655,7 @@
    "staffs": 40,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 185,
+   "mealDays": 190,
    "avgKcal": 823,
    "avgWastePerPersonG": 128.8
   },
@@ -1693,7 +1693,7 @@
    "coedu": "남여공학",
    "homepage": "http://eojin.sjedums.kr",
    "tel": "0444100750",
-   "avgServed": 431,
+   "avgServed": 430,
    "classes": 16,
    "students": 398,
    "staff": 44,
@@ -1701,8 +1701,8 @@
    "staffs": 11,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 184,
-   "avgKcal": 804,
+   "mealDays": 189,
+   "avgKcal": 803,
    "avgWastePerPersonG": 90.1
   },
   {
@@ -1724,8 +1724,8 @@
    "staffs": 4,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 188,
-   "avgKcal": 808,
+   "mealDays": 190,
+   "avgKcal": 807,
    "avgWastePerPersonG": 103.4
   },
   {
@@ -1747,8 +1747,8 @@
    "staffs": 12,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 187,
-   "avgKcal": 960,
+   "mealDays": 189,
+   "avgKcal": 958,
    "avgWastePerPersonG": 110.8
   },
   {
@@ -1770,8 +1770,8 @@
    "staffs": 7,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 181,
-   "avgKcal": 709,
+   "mealDays": 186,
+   "avgKcal": 710,
    "avgWastePerPersonG": 96.4
   },
   {
@@ -1808,7 +1808,7 @@
    "coedu": "남여공학",
    "homepage": "http://jochiwon.sjedums.kr",
    "tel": "044-863-0772",
-   "avgServed": 843,
+   "avgServed": 842,
    "classes": 29,
    "students": 794,
    "staff": 82,
@@ -1816,7 +1816,7 @@
    "staffs": 24,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 185,
+   "mealDays": 190,
    "avgKcal": 836,
    "avgWastePerPersonG": 123.0
   },
@@ -1831,7 +1831,7 @@
    "coedu": "남여공학",
    "homepage": "http://jongchon.sjedums.kr/",
    "tel": "044-903-3200",
-   "avgServed": 1156,
+   "avgServed": 1154,
    "classes": 40,
    "students": 1086,
    "staff": 106,
@@ -1839,7 +1839,7 @@
    "staffs": 25,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 187,
+   "mealDays": 190,
    "avgKcal": 822,
    "avgWastePerPersonG": 108.6
   },
@@ -1854,7 +1854,7 @@
    "coedu": "남여공학",
    "homepage": "https://jiphyeon.sjedums.kr",
    "tel": "044-902-9600",
-   "avgServed": 428,
+   "avgServed": 427,
    "classes": 16,
    "students": 384,
    "staff": 56,
@@ -1862,8 +1862,8 @@
    "staffs": 15,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 184,
-   "avgKcal": 884,
+   "mealDays": 189,
+   "avgKcal": 885,
    "avgWastePerPersonG": 122.1
   },
   {
@@ -1885,7 +1885,7 @@
    "staffs": 20,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 187,
+   "mealDays": 189,
    "avgKcal": 795,
    "avgWastePerPersonG": 126.5
   },
@@ -1900,7 +1900,7 @@
    "coedu": "남여공학",
    "homepage": "http://haemil.sjedums.kr",
    "tel": "044-902-7200",
-   "avgServed": 346,
+   "avgServed": 339,
    "classes": 19,
    "students": 501,
    "staff": 55,
@@ -1908,7 +1908,7 @@
    "staffs": 12,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 182,
+   "mealDays": 188,
    "avgKcal": 845,
    "avgWastePerPersonG": 106.9
   },
@@ -1931,8 +1931,8 @@
    "staffs": 20,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 187,
-   "avgKcal": 807,
+   "mealDays": 191,
+   "avgKcal": 808,
    "avgWastePerPersonG": 97.9
   },
   {
@@ -1992,7 +1992,7 @@
    "coedu": "남여공학",
    "homepage": "http://duru.sjeduhs.kr",
    "tel": "044-903-2200",
-   "avgServed": 862,
+   "avgServed": 861,
    "classes": 31,
    "students": 813,
    "staff": 90,
@@ -2000,8 +2000,8 @@
    "staffs": 23,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 187,
-   "avgKcal": 826,
+   "mealDays": 190,
+   "avgKcal": 825,
    "avgWastePerPersonG": 115.5
   },
   {
@@ -2023,8 +2023,8 @@
    "staffs": 20,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 186,
-   "avgKcal": 945,
+   "mealDays": 189,
+   "avgKcal": 944,
    "avgWastePerPersonG": 114.6
   },
   {
@@ -2069,7 +2069,7 @@
    "staffs": 24,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 186,
+   "mealDays": 189,
    "avgKcal": 905,
    "avgWastePerPersonG": 100.2
   },
@@ -2084,7 +2084,7 @@
    "coedu": "남",
    "homepage": "http://sejong.sjeduhs.kr/",
    "tel": "044-320-6641",
-   "avgServed": 752,
+   "avgServed": 718,
    "classes": 29,
    "students": 740,
    "staff": 94,
@@ -2092,8 +2092,8 @@
    "staffs": 23,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 201,
-   "avgKcal": 1115,
+   "mealDays": 211,
+   "avgKcal": 1114,
    "avgWastePerPersonG": 118.0
   },
   {
@@ -2130,7 +2130,7 @@
    "coedu": "남여공학",
    "homepage": "http://sjgl.sjeduhs.kr",
    "tel": "044-410-0505",
-   "avgServed": 340,
+   "avgServed": 328,
    "classes": 15,
    "students": 304,
    "staff": 75,
@@ -2138,8 +2138,8 @@
    "staffs": 24,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 200,
-   "avgKcal": 861,
+   "mealDays": 210,
+   "avgKcal": 858,
    "avgWastePerPersonG": 106.9
   },
   {
@@ -2184,8 +2184,8 @@
    "staffs": 19,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 186,
-   "avgKcal": 932,
+   "mealDays": 190,
+   "avgKcal": 931,
    "avgWastePerPersonG": 98.2
   },
   {
@@ -2253,8 +2253,8 @@
    "staffs": 24,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 186,
-   "avgKcal": 854,
+   "mealDays": 190,
+   "avgKcal": 846,
    "avgWastePerPersonG": 136.8
   },
   {
@@ -2299,7 +2299,7 @@
    "staffs": 23,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 187,
+   "mealDays": 189,
    "avgKcal": 835,
    "avgWastePerPersonG": 119.4
   },
@@ -2345,8 +2345,8 @@
    "staffs": 22,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 180,
-   "avgKcal": 870,
+   "mealDays": 183,
+   "avgKcal": 867,
    "avgWastePerPersonG": 111.1
   },
   {
@@ -2360,7 +2360,7 @@
    "coedu": "남여공학",
    "homepage": "http://jongchon.sjeduhs.kr",
    "tel": "044-903-2100",
-   "avgServed": 1116,
+   "avgServed": 1113,
    "classes": 38,
    "students": 1047,
    "staff": 115,
@@ -2368,8 +2368,8 @@
    "staffs": 25,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 182,
-   "avgKcal": 1075,
+   "mealDays": 186,
+   "avgKcal": 1077,
    "avgWastePerPersonG": 111.8
   },
   {
@@ -2383,7 +2383,7 @@
    "coedu": "남여공학",
    "homepage": "http://sjhansol.sjeduhs.kr/",
    "tel": "044-410-4111",
-   "avgServed": 696,
+   "avgServed": 695,
    "classes": 24,
    "students": 650,
    "staff": 85,
@@ -2391,8 +2391,8 @@
    "staffs": 23,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 187,
-   "avgKcal": 935,
+   "mealDays": 190,
+   "avgKcal": 936,
    "avgWastePerPersonG": 131.6
   },
   {
@@ -2406,7 +2406,7 @@
    "coedu": "남여공학",
    "homepage": "http://haemil.sjeduhs.kr",
    "tel": "044-902-8500",
-   "avgServed": 346,
+   "avgServed": 339,
    "classes": 14,
    "students": 322,
    "staff": 55,
@@ -2414,7 +2414,7 @@
    "staffs": 14,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 188,
+   "mealDays": 194,
    "avgKcal": 845,
    "avgWastePerPersonG": 132.9
   },
@@ -2437,7 +2437,7 @@
    "staffs": 67,
    "statsSource": "schoolinfo",
    "statsYear": 2026,
-   "mealDays": 185,
+   "mealDays": 190,
    "avgKcal": 784,
    "avgWastePerPersonG": 104.2
   },
